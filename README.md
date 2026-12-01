@@ -36,6 +36,22 @@ Precision (kesinlik) iki modda da düşüktür (≈ 0,38). Yanlış pozitiflerin
 | Eğitim | 50 epoch, 42. epoch seçildi (doğrulama sahnelerinde iki sınıf ortalama AP50 0,994) |
 | Çıkarım | FP32, batch 1, giriş 640, güven eşiği 0,25 |
 
+## Veri ve ağırlıklar
+
+Eğitim veri kümesi, eğitilmiş model ağırlığı ve 60 koşunun kayıtları büyük olduğu için depoya girmez (`.gitignore`). Bunlar [Releases](https://github.com/FM2-Devs/AEGIS-Swarm/releases) sayfasında hafif paket olarak sunulur.
+
+| Dosya | İçerik |
+|---|---|
+| `aegis-model-b_plani_secilen.pt` | Eğitilmiş YOLO26L ağırlığı (42. epoch) |
+| `aegis-veri-egitim_veri.tar.zst.00`, `.01` | Eğitim ve doğrulama veri kümesi: 8.400 Gazebo görüntüsü ve etiketleri (iki parçalı tek arşiv) |
+| `aegis-kosular-60-hafif.tar.zst` | 60 koşunun kayıtları ve sonuç dosyaları |
+| `aegis-egitim-kayitlari.tar.zst` | Eğitim grafikleri, sonuç tablosu, epoch seçimi ve özet listeleri |
+| `SHA256SUMS.txt` | Bütün dosyaların SHA-256 özetleri |
+
+Dosyaları indirdikten sonra `sha256sum -c SHA256SUMS.txt` ile doğrulayın. Ağırlığın özeti [`model/ozetler/model-veri-sha256.txt`](model/ozetler/model-veri-sha256.txt) listesiyle aynıdır. Veri kümesi `.generated/veri/` altına açılır (`egitim_veri/` klasörü).
+
+Ağırlık, Ultralytics YOLO26L'den türetilmiştir ve AGPL-3.0 kapsamındadır. Veri kümesindeki modellerin atıfları [`KAYNAKLAR.md`](KAYNAKLAR.md) dosyasındadır. Veri kümesi `model/veri/veri_uret.sh` ile yeniden üretilebilir. Koşular yeniden üretilemez, yalnız kayıtları ve sonuçları incelenebilir ([`sonuclar/`](sonuclar/)).
+
 ## Kurulum ve çalıştırma
 
 Yalnız Ubuntu 24.04 (İngilizce) desteklenir. Kurulum betiği sudo şifresi ister, normal kullanıcıyla çalıştırın:
