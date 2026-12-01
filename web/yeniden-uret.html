@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yeniden üret | AEGIS</title>
+<meta name="description" content="AEGIS simülasyon deneyini yeniden üretmek için kurulum ve doğrulama adımları.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="css/stil.css?v=20261201c">
+<script src="js/ortak.js?v=20261201c"></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div id="ust-yer"><noscript><nav class="menu-noscript" aria-label="Ana menü"><strong>AEGIS</strong> <a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></noscript></div>
+<div class="not-bandi" role="note"><p><strong>Bu bir simülasyon deneyidir.</strong> Gerçek uçuş ya da gömülü donanım doğrulaması yoktur. Sonuçlar bu simülasyona özgüdür.</p></div>
+<main id="icerik">
+
+<section class="ust-baslik"><div class="kap">
+<p class="ust-etiket belir">Yeniden üret</p>
+<h1 class="belir">Kurulum ve doğrulama adımları.</h1>
+<p class="ozet belir gecikme-1">Deney tek bir bilgisayarda çalışır. Aşağıdaki adımlar depodaki betiklerin özetidir. Ayrıntı için depodaki <code>README.md</code> dosyasına bakılabilir.</p>
+</div></section>
+
+<section class="bolum gri"><div class="kap">
+<h2 class="belir">Önce bilinmesi gerekenler</h2>
+<ul class="sade dar belir">
+<li>Yalnız <strong>Ubuntu 24.04 (İngilizce)</strong> desteklenir.</li>
+<li>Deney, tek NVIDIA GPU'lu bir makinede koşuldu: AMD Ryzen 9 7950X, 32 GB RAM, NVIDIA RTX 5070 (12 GB). NVIDIA sürücüsü kurulum betikleri tarafından kurulmaz, yalnız doğrulanır.</li>
+<li>Yazılım sürümleri tek yerde, depodaki <code>kurulum/surumler/versions.env</code> dosyasında tanımlıdır. Python kilit dosyaları da aynı klasördedir.</li>
+<li>Model ağırlıkları ve koşu verileri depoya girmez. Ağırlıkların izlenmesi SHA-256 listesiyle yapılır.</li>
+</ul>
+<div class="not-kutu belir dar"><p><strong>Yönetici yetkisi gerektiren adımlar.</strong> Kurulum betiği paket kurmak ve ağ emülasyonunu ayarlamak için <code>sudo</code> kullanır. Betik root olarak değil, normal kullanıcıyla başlatılır ve şifreyi gerektiğinde kendisi ister. <code>sudo</code> gerektiren adımları kendi terminalinizde (örneğin Konsole) çalıştırın. Önce <code>--dry-run</code> ile ne yapacağını görebilirsiniz.</p></div>
+</div></section>
+
+<section class="bolum"><div class="kap">
+<h2 class="belir">Adımlar</h2>
+<ol class="adim dar">
+<li class="belir"><h3>Depoyu alın</h3>
+<p>Depoyu klonlayın ve klasörüne girin.</p></li>
+<li class="belir"><h3>Kurulumu önceden izleyin</h3>
+<p>Hiçbir şey kurmadan yapılacak işleri gösterir. Sudo gerektirmez.</p>
+<pre><code>kurulum/kur.sh --dry-run</code></pre></li>
+<li class="belir"><h3>Kurun (kendi terminalinizde)</h3>
+<p>Betik sudo şifresi ister. Önce makinenin uygunluğunu denetler, geçmezse şifre sormaz ve kuruluma başlamaz. Adımlar sırayla çalışır: sistem ön kontrolü, temel paketler, ROS 2, Gazebo, PX4 SITL, Python ortamı, proje derlemesi ve ağ emülasyonu. Tekrar çalıştırılabilir, kurulu olanı atlar.</p>
+<pre><code>kurulum/kur.sh</code></pre>
+<p class="soluk kucuk">Tek adım için <code>--only</code>, belirli adımdan devam için <code>--from</code> kullanılabilir. Ağ emülasyonu kalıcı değildir. Bilgisayarı yeniden başlattıktan sonra tekrar uygulamanız gerekir.</p></li>
+<li class="belir"><h3>Kurulumu doğrulayın</h3>
+<p>Salt okunur çalışır, sudo gerektirmez. Her adım için sonuç tablosunu yazar.</p>
+<pre><code>kurulum/dogrula.sh</code></pre></li>
+<li class="belir"><h3>Tek bir sahneyi koşun</h3>
+<p>Ortamı yükleyin, sonra bir sahneyi seçtiğiniz modda başlatın. Mimari <code>ucta</code> ya da <code>merkezi</code> olabilir.</p>
+<pre><code>source kurulum/ortam.sh
+kosu/kosu.sh baslat --arac 3 --yer-istasyonu var \
+  --mimari ucta --sahne S-TEST-0001
+kosu/kosu.sh bekle
+kosu/kosu.sh durdur</code></pre></li>
+<li class="belir"><h3>Bütün deneyi koşun</h3>
+<p>60 koşunun tamamı için otomasyon betiği kullanılır. Plan önce yazılır, sonra yürütülür. Yeniden başlatılabilirdir, bitmiş koşuları atlar. <code>--dry-run</code> hiçbir şeyi çalıştırmaz.</p>
+<pre><code>kosu/kosu_otomasyon.sh planla
+kosu/kosu_otomasyon.sh calistir
+kosu/kosu_otomasyon.sh durum</code></pre></li>
+<li class="belir"><h3>Dosyaları doğrulayın</h3>
+<p>Sahne, rota ve hedef listesi gibi dosyalar şemaya karşı denetlenir. Çıkış kodu 0 geçerli, 1 geçersiz demektir.</p>
+<pre><code>python3 -I kosu/yardimci/sozlesme_dogrula.py \
+  dunya/dunyalar/test/S-TEST-0001/sahne.json</code></pre></li>
+<li class="belir"><h3>Analizi çalıştırın</h3>
+<p>Değerlendirme betikleri <code>analiz/degerlendirme/</code> altındadır: eşleştirme, iyileşme analizi, bootstrap (yeniden örnekleme) güven aralığı ve karar kuralı. Ek ölçülerin incelemesi <code>analiz/inceleme/</code> altındadır. Ayrıntılı tanımlar için <a href="deneyler.html">Deneyler</a> sayfasına bakılabilir.</p></li>
+</ol>
+</div></section>
+
+<section class="bolum gri"><div class="kap">
+<h2 class="belir">Depo yapısı</h2>
+<div class="tablo-sar belir"><table><thead><tr><th scope="col">Klasör</th><th scope="col">İçerik</th></tr></thead><tbody>
+<tr><td><code>suru/</code></td><td>ROS 2 paketleri: İHA düğümü, yer istasyonu, iletiler</td></tr>
+<tr><td><code>dunya/</code></td><td>Sahne üretimi, varlıklar, 100 sahne (30'u test sahnesi)</td></tr>
+<tr><td><code>model/</code></td><td>Eğitim verisi üretimi ve model eğitimi</td></tr>
+<tr><td><code>kosu/</code></td><td>Koşu başlatma, otomasyon, ölçüm</td></tr>
+<tr><td><code>analiz/</code></td><td>Değerlendirme ve istatistik</td></tr>
+<tr><td><code>sonuclar/</code></td><td>Sonuç raporu, ek ölçüler, tablolar</td></tr>
+<tr><td><code>belgeler/</code></td><td>Mimari, ölçütlerin tanımı, dosya biçimleri</td></tr>
+<tr><td><code>kurulum/</code></td><td>Kurulum, doğrulama, sürüm kilitleri</td></tr>
+<tr><td><code>yapilandirma/</code></td><td>Deney ayarları ve sahne listesi</td></tr>
+</tbody></table></div>
+<p class="soluk kucuk belir not-orta">Bu bir simülasyon deneyidir. Burada anlatılan adımlar simülasyonu yeniden üretmek içindir, gerçek donanım kurulumu için değildir.</p>
+</div></section>
+
+</main>
+<div id="alt-yer"><noscript><footer class="alt-bilgi"><div class="kap"><p>Bu bir simülasyon deneyidir. Gerçek uçuş ya da gömülü donanım doğrulaması yoktur.</p><nav aria-label="Alt bilgi menüsü"><a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></div></footer></noscript></div>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimari | AEGIS</title>
+<meta name="description" content="AEGIS sürüsünün bileşenleri, uçta ve merkezi mod ve ölçülen ağın kuralları.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="css/stil.css?v=20261201c">
+<script src="js/ortak.js?v=20261201c"></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div id="ust-yer"><noscript><nav class="menu-noscript" aria-label="Ana menü"><strong>AEGIS</strong> <a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></noscript></div>
+<div class="not-bandi" role="note"><p><strong>Bu bir simülasyon deneyidir.</strong> Gerçek uçuş ya da gömülü donanım doğrulaması yoktur. Sonuçlar bu simülasyona özgüdür.</p></div>
+<main id="icerik">
+
+<section class="ust-baslik"><div class="kap">
+<p class="ust-etiket belir">Mimari</p>
+<h1 class="belir">Sürü, yer istasyonu ve ortak ağ.</h1>
+<p class="ozet belir gecikme-1">İki mod arasında yalnız üç şey değişir: ağdan geçen veri, çıkarımın yapıldığı yer ve kare sonucunun oluştuğu yer.</p>
+</div></section>
+
+<section class="bolum gri"><div class="kap">
+<h2 class="belir">İki mimarinin veri yolu</h2>
+<p class="soluk dar belir">Sahne, rota, tohumlar, kamera, model ağırlıkları ve çıkarım ayarları iki modda aynıdır. Çıkarım iki modda da aynı GPU'da yapılır (FP32, batch 1, <code>nms=False</code>, güven eşiği 0,25).</p>
+<div class="izgara iki">
+<figure class="kart belir"><h3>Uçta mod</h3><svg class="sema" viewBox="0 0 380 470" role="img" aria-labelledby="t-ucta d-ucta">
+<title id="t-ucta">Uçta mod veri yolu</title>
+<desc id="d-ucta">Kamera görüntüsü İHA içindeki çıkarım işçisinde işlenir. Ağdan yalnız kare sonuçları, durum ve görev iletileri geçer. Yer istasyonu hedefleri birleştirir.</desc>
+<defs><marker id="ok-ucta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path class="ok" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="kutu kesik" x="20" y="14" width="340" height="210" rx="18"/>
+<text class="soluk-yazi" x="36" y="36">İHA (3 adet)</text>
+<rect class="kutu" x="80" y="48" width="220" height="38" rx="10"/><text x="190" y="72" text-anchor="middle">Kamera 640 × 480, 2 kare/s</text>
+<line class="hat" x1="190" y1="86" x2="190" y2="110" marker-end="url(#ok-ucta)"/>
+<rect class="kutu dolu" x="110" y="112" width="160" height="38" rx="10"/><text x="190" y="136" text-anchor="middle">Çıkarım işçisi</text>
+<line class="hat" x1="190" y1="150" x2="190" y2="170" marker-end="url(#ok-ucta)"/>
+<rect class="kutu" x="110" y="172" width="160" height="38" rx="10"/><text x="190" y="196" text-anchor="middle">İHA süreci</text>
+<line class="hat ince" x1="190" y1="224" x2="190" y2="270" marker-end="url(#ok-ucta)"/>
+<text class="soluk-yazi" x="204" y="246">kare sonucu, durum, görev</text>
+<text class="soluk-yazi" x="204" y="262">16,51 MB (sahne ortalaması)</text>
+<rect class="kutu dolu" x="40" y="272" width="300" height="30" rx="15"/>
+<text x="190" y="292" text-anchor="middle" class="baslik-yazi">Ortak ağ, 25 Mbit/s</text>
+<line class="hat" x1="190" y1="302" x2="190" y2="330" marker-end="url(#ok-ucta)"/>
+<rect class="kutu" x="20" y="332" width="340" height="96" rx="18"/>
+<text class="soluk-yazi" x="36" y="354">Yer istasyonu</text>
+<rect class="kutu dolu" x="90" y="368" width="200" height="38" rx="10"/><text x="190" y="392" text-anchor="middle">Hedef birleştirme, koordinatör</text>
+</svg>
+<figcaption>Görüntü ağa çıkmaz. Yalnız kare sonuçları, durum ve görev iletileri gider.</figcaption></figure>
+<figure class="kart belir gecikme-1"><h3>Merkezi mod</h3><svg class="sema" viewBox="0 0 380 470" role="img" aria-labelledby="t-merkezi d-merkezi">
+<title id="t-merkezi">Merkezi mod veri yolu</title>
+<desc id="d-merkezi">Kamera görüntüsü sıkıştırılmadan ağa verilir ve yer istasyonundaki çıkarım işçilerinde işlenir. Ağdan ham görüntü geçer.</desc>
+<defs><marker id="ok-merkezi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path class="ok" d="M0 0L10 5L0 10z"/></marker></defs>
+<rect class="kutu kesik" x="20" y="14" width="340" height="190" rx="18"/>
+<text class="soluk-yazi" x="36" y="36">İHA (3 adet)</text>
+<rect class="kutu" x="80" y="48" width="220" height="38" rx="10"/><text x="190" y="72" text-anchor="middle">Kamera 640 × 480, 2 kare/s</text>
+<line class="hat" x1="190" y1="86" x2="190" y2="110" marker-end="url(#ok-merkezi)"/>
+<rect class="kutu" x="110" y="112" width="160" height="38" rx="10"/><text x="190" y="136" text-anchor="middle">Kamera alıcısı</text>
+<line class="hat" x1="190" y1="150" x2="190" y2="170" marker-end="url(#ok-merkezi)"/>
+<line class="hat kalin" x1="190" y1="170" x2="190" y2="252"/><path class="ok" d="M178 252 L202 252 L190 268z"/>
+<text class="soluk-yazi" x="206" y="226">ham görüntü (TCP)</text>
+<text class="soluk-yazi" x="206" y="242">1.088,28 MB (sahne ortalaması)</text>
+<rect class="kutu dolu" x="40" y="272" width="300" height="30" rx="15"/>
+<text x="190" y="292" text-anchor="middle" class="baslik-yazi">Ortak ağ, 25 Mbit/s</text>
+<line class="hat" x1="190" y1="302" x2="190" y2="330" marker-end="url(#ok-merkezi)"/>
+<rect class="kutu" x="20" y="332" width="340" height="108" rx="18"/>
+<text class="soluk-yazi" x="36" y="354">Yer istasyonu</text>
+<rect class="kutu dolu" x="90" y="364" width="200" height="34" rx="10"/><text x="190" y="386" text-anchor="middle">Çıkarım işçileri (3 adet)</text>
+<text class="soluk-yazi" x="190" y="424" text-anchor="middle">sonra hedef birleştirme, koordinatör</text>
+</svg>
+<figcaption>Sıkıştırılmamış görüntü, İHA başına bir TCP kanalıyla yer istasyonuna gider. Çıkarım orada yapılır. Durum ve görev iletileri DDS ile gider.</figcaption></figure>
+</div>
+<p class="soluk kucuk belir not-orta">Çizgi kalınlığı veri miktarını nitel olarak gösterir. Sayılar 30 test sahnesinin ortalamasıdır.</p>
+</div></section>
+
+<section class="bolum"><div class="kap">
+<h2 class="belir">Genel görünüm</h2>
+<div class="dar belir">
+<p>Her şey tek bilgisayarda ve tek ağ ad alanında çalışır. İki tür bağlantı vardır. İç bağlantılar <code>127.0.0.1</code> üzerindedir ve ölçülmez. Sürü ağı ise loopback üzerindeki <code>10.10.0.0/24</code> bloğudur. Sürü ağının bütün trafiği tek bir ortak kapasite sınırlayıcıdan geçer ve ölçülür.</p>
+</div>
+<div class="izgara uc" style="margin-top:1.6rem">
+<div class="kart belir"><h3>Simülasyon</h3><p>Gazebo Harmonic başsız çalışır ve fiziği, üç kamerayı ve afet sahnesini sağlar. Üç PX4 SITL örneği (<code>MAV_SYS_ID</code> 1–3) MAVLink ile bağlanır.</p></div>
+<div class="kart belir gecikme-1"><h3>İHA süreci</h3><p>Her İHA için bir ROS 2 düğümü (<code>/uav_N</code>): kamera alıcısı, çıkarım işçisi (yalnız uçta mod), PX4'e komut yazan tek modül ve durum makinesi.</p></div>
+<div class="kart belir gecikme-2"><h3>Yer istasyonu süreci</h3><p><code>/gcs</code>: görev koordinatörü (bariyer, t0, COMPLETE, t1), hedef birleştirme, izleme ve komut arayüzü. Merkezi modda üç çıkarım işçisi de burada çalışır.</p></div>
+</div>
+<h3 style="margin-top:2.4rem" class="belir">Yazılım paketleri</h3>
+<div class="tablo-sar belir"><table><thead><tr><th scope="col">Paket</th><th scope="col">İçerik</th></tr></thead><tbody>
+<tr><td><code>suru/swarm_msgs</code></td><td>Yalnız ileti tanımları</td></tr>
+<tr><td><code>suru/swarm_vehicle</code></td><td>İHA süreci</td></tr>
+<tr><td><code>suru/swarm_gcs</code></td><td>Yer istasyonu süreci</td></tr></tbody></table></div>
+<ul class="sade belir dar">
+<li>İHA içi modüller ile çıkarım alt süreçleri arasında DDS kullanılmaz. Bu iletişim IP kullanmayan yerel kanaldan geçer.</li>
+<li>Kamera alıcısı Gazebo görüntü konusuna gz-transport ile doğrudan abone olur. Ölçülen ağda ek DDS katılımcısı oluşmaz.</li>
+<li>Yer istasyonunun komutları tek yoldan gider: İHA komut konusu, <code>px4_adapter</code>, MAVSDK-Python, MAVLink, PX4.</li>
+<li>Telemetri ters yoldan 2 Hz ile DDS'e çıkar.</li>
+</ul>
+</div></section>
+
+<section class="bolum gri"><div class="kap">
+<h2 class="belir">Ağ</h2>
+<div class="izgara iki">
+<div class="kart belir"><h3>Ağ emülasyonu</h3>
+<ul class="sade"><li>Loopback üzerinde <code>10.10.0.0/24</code> bloğu ve tek ortak <code>tc</code> (htb) sınıfı vardır.</li>
+<li>Hız 25 Mbit/s'dir ve deney boyunca sabittir.</li>
+<li>Kuyruk bayt sınırlı tek FIFO'dur: 4 MiB. Dolu kuyruk yaklaşık 1,3 s'de boşalır.</li>
+<li>Sabit ek gecikme ve kasıtlı paket kaybı yoktur.</li></ul></div>
+<div class="kart belir gecikme-1"><h3>DDS</h3>
+<ul class="sade"><li>Tek bir Fast DDS profili kullanılır. Yalnız UDPv4 açıktır.</li>
+<li>Paylaşımlı bellek, veri paylaşımı (<code>data-sharing</code>) ve süreç içi (<code>intraprocess</code>) teslim kapalıdır.</li>
+<li>Keşif sabit tek yayın listesiyle yapılır. RMW katmanı <code>rmw_fastrtps_cpp</code>'dir.</li>
+<li>Fast DDS'in varsayılan çoklu yayın keşif duyurusu profille kapatılamaz. Bu yüzden sınırlayıcıya alınır ve ölçülen trafiğe girer.</li></ul></div>
+</div>
+<p class="belir not-orta" style="color:var(--yazi)">Merkezi modda üç kameranın nominal ham yükü <code>3 × 640 × 480 × 3 × 2 × 8 = 44,2368 Mbit/s</code>'tir. Bu, 25 Mbit/s'lik sınırın üzerindedir ve kuyruk oluşur. Uygulama kuyrukları disk destekli tutulur. Taşma olduğunda kareler sessizce atılmaz.</p>
+
+<h3 style="margin-top:2rem" class="belir">Ölçülen ağa girenler ve girmeyenler</h3>
+<div class="tablo-sar belir"><table><thead><tr><th scope="col">Trafik</th><th scope="col">Ölçülen ağ (D)</th></tr></thead><tbody>
+<tr><td>İHA-yer istasyonu ve İHA'lar arası DDS iletileri (durum, görev, kare sonucu, "kare alınamadı", komut)</td><td>dahil</td></tr>
+<tr><td>Merkezi mod görüntü kanalı (İHA başına TCP), TCP onayları ve yeniden iletimler</td><td>dahil</td></tr>
+<tr><td>DDS keşif ve denetim paketleri, tarama başlatma ve bitiş iletileri</td><td>dahil</td></tr>
+<tr><td>Ortak COMPLETE iletisi ve İHA'lara ulaşması</td><td>dışı (t1'den sonra)</td></tr>
+<tr><td>Gazebo-PX4 SITL, Gazebo kamerası ve kamera alıcısı (gz-transport)</td><td>dışı (<code>127.0.0.1</code>)</td></tr>
+<tr><td>PX4 ve mavsdk_server (MAVLink/UDP), MAVSDK-Python ve mavsdk_server (gRPC)</td><td>dışı (<code>127.0.0.1</code>)</td></tr>
+<tr><td>İHA süreci ve çıkarım alt süreci, yer istasyonu ve çıkarım alt süreçleri (IP'siz yerel kanal)</td><td>dışı</td></tr>
+<tr><td>Yer istasyonunun Gazebo damga kaydını yerel dosyadan okuması (yedek yol)</td><td>dışı</td></tr>
+</tbody></table></div>
+
+<h3 style="margin-top:2rem" class="belir">Kimlikler ve adresler</h3>
+<div class="tablo-sar belir"><table><thead><tr><th scope="col">İHA</th><th scope="col">PX4 <code>MAV_SYS_ID</code></th><th scope="col">MAVSDK UDP</th><th scope="col">Yerel gRPC</th><th scope="col">ROS 2 ad alanı</th><th scope="col">Ağ adresi</th></tr></thead><tbody>
+<tr><td>İHA 1</td><td>1</td><td>14540</td><td>20051</td><td><code>/uav_1</code></td><td>10.10.0.1</td></tr>
+<tr><td>İHA 2</td><td>2</td><td>14541</td><td>20052</td><td><code>/uav_2</code></td><td>10.10.0.2</td></tr>
+<tr><td>İHA 3</td><td>3</td><td>14542</td><td>20053</td><td><code>/uav_3</code></td><td>10.10.0.3</td></tr>
+<tr><td>Yer istasyonu</td><td>-</td><td>-</td><td>-</td><td><code>/gcs</code></td><td>10.10.0.10</td></tr>
+</tbody></table></div>
+<p class="soluk kucuk not-orta">Değerler depodaki <code>yapilandirma/deney.env</code> dosyasında tanımlıdır ve bütün başlatma betikleri oradan okur.</p>
+</div></section>
+
+<section class="bolum"><div class="kap">
+<h2 class="belir">İHA görev durumları ve bir koşunun akışı</h2>
+<p class="belir dar">Üç İHA aynı durum makinesini izler.</p>
+<p class="belir" style="font-size:1.15rem;font-weight:600;text-align:center;margin-top:1.4rem"><span aria-hidden="true">HAZIR → BARIYER_BEKLE → TARAMA → WAIT → TAMAMLANDI</span><span class="sr-only" style="position:absolute;left:-9999px">Hazır, bariyer bekle, tarama, wait, tamamlandı</span></p>
+<ol class="adim belir dar" style="margin-top:1.5rem">
+<li>Her İHA hazır bildirimini yer istasyonuna gönderir.</li>
+<li>Üç İHA hazır olunca koordinatör bariyeri açar ve t0 anında tarama başlatma iletisini yayımlar.</li>
+<li>Tarama sürerken her kare için bir kare sonucu üretilir ve yer istasyonuna gider. Tespit yoksa bunu bildiren boş sonuç gider. Alıcıya ulaşmayan kare için "kare alınamadı" kaydı yazılır.</li>
+<li>İHA rotanın son noktasına ulaşınca tarama bitiş bildirimini gönderir ve WAIT durumuna geçer.</li>
+<li>Koordinatör bitiş koşullarını doğrular ve t1 anını kaydeder.</li>
+<li>Ortak COMPLETE iletisi yayımlanır, İHA'lar TAMAMLANDI durumuna geçer.</li>
+</ol>
+<p class="belir dar">Ortak COMPLETE için üç koşul gerekir: bütün tarama bitiş bildirimleri alınmıştır, bildirilen aralıktaki her kare numarası için bir kare sonucu ya da "kare alınamadı" kaydı yer istasyonundadır ve nihai hedef birleştirme tamamlanmıştır. Koşullar zaman aşımı H (1140 s) içinde sağlanmazsa koşu "tamamlanamadı" olarak kaydedilir.</p>
+<p class="belir dar">Dinamik yeniden bölgeleme ve kayıp İHA'nın görevini devralma kapsam dışıdır.</p>
+<div class="dugme-sira orta belir"><a class="dugme ikincil" href="deneyler.html">Ölçütler ve deney tasarımı</a></div>
+</div></section>
+
+</main>
+<div id="alt-yer"><noscript><footer class="alt-bilgi"><div class="kap"><p>Bu bir simülasyon deneyidir. Gerçek uçuş ya da gömülü donanım doğrulaması yoktur.</p><nav aria-label="Alt bilgi menüsü"><a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></div></footer></noscript></div>
+
+</body>
+</html>

@@ -1,0 +1,969 @@
+{
+ "kaynak": [
+  "sonuclar/tablolar/istatistik/bootstrap_ga.md",
+  "sonuclar/tablolar/istatistik/karar.md",
+  "sonuclar/tablolar/istatistik/sansurlu_ozet.md",
+  "sonuclar/tablolar/istatistik/sansurlu_cift.md",
+  "sonuclar/tablolar/istatistik/sansurlu_kosu.md",
+  "sonuclar/tablolar/ag_ve_sure/iyilesme_ozet.md",
+  "sonuclar/tablolar/tespit/eslestirme_ozet.md",
+  "sonuclar/tablolar/ag_ve_sure/iyilesme_dislanan.md",
+  "sonuclar/tablolar/tespit/eslestirme_dislanan.md"
+ ],
+ "tablolar": {
+  "bootstrap_ga": [
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "r_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 99.89,
+    "ga_alt": 99.67,
+    "ga_ust": 100.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "r_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 99.89,
+    "ga_alt": 99.67,
+    "ga_ust": 100.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "r_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.0,
+    "ga_alt": 0.0,
+    "ga_ust": 0.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "insan_r_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 99.78,
+    "ga_alt": 99.33,
+    "ga_ust": 100.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "insan_r_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 99.78,
+    "ga_alt": 99.33,
+    "ga_ust": 100.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "insan_r_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.0,
+    "ga_alt": 0.0,
+    "ga_ust": 0.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "enkaz_r_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 100.0,
+    "ga_alt": 100.0,
+    "ga_ust": 100.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "enkaz_r_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 100.0,
+    "ga_alt": 100.0,
+    "ga_ust": 100.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "enkaz_r_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.0,
+    "ga_alt": 0.0,
+    "ga_ust": 0.0,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "fp_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 48.57,
+    "ga_alt": 46.8,
+    "ga_ust": 50.43,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "fp_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 50.23,
+    "ga_alt": 46.93,
+    "ga_ust": 53.97,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "precision_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.38,
+    "ga_alt": 0.37,
+    "ga_ust": 0.39,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "eslestirme_sahne",
+    "olcut": "precision_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.38,
+    "ga_alt": 0.36,
+    "ga_ust": 0.39,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "d_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 16.51,
+    "ga_alt": 16.5,
+    "ga_ust": 16.52,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "d_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 1088.28,
+    "ga_alt": 1087.9,
+    "ga_ust": 1088.67,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "d_iyilesme_yuzde",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 98.48,
+    "ga_alt": 98.48,
+    "ga_ust": 98.48,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "b_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.69,
+    "ga_alt": 0.69,
+    "ga_ust": 0.69,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "b_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 24.98,
+    "ga_alt": 24.98,
+    "ga_ust": 24.98,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "b_iyilesme_yuzde",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 97.24,
+    "ga_alt": 97.24,
+    "ga_ust": 97.24,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "t_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 191.8,
+    "ga_alt": 191.72,
+    "ga_ust": 191.87,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "t_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 348.53,
+    "ga_alt": 348.42,
+    "ga_ust": 348.64,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "t_iyilesme_yuzde",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 44.97,
+    "ga_alt": 44.95,
+    "ga_ust": 44.99,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "l_ortanca_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.02,
+    "ga_alt": 0.02,
+    "ga_ust": 0.02,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "l_ortanca_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 79.1,
+    "ga_alt": 79.06,
+    "ga_ust": 79.13,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "l_ortanca_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 79.07,
+    "ga_alt": 79.04,
+    "ga_ust": 79.1,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "l_p95_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.03,
+    "ga_alt": 0.03,
+    "ga_ust": 0.03,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "l_p95_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 149.59,
+    "ga_alt": 149.54,
+    "ga_ust": 149.64,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   },
+   {
+    "tablo": "iyilesme_sahne",
+    "olcut": "l_p95_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 149.56,
+    "ga_alt": 149.51,
+    "ga_ust": 149.62,
+    "yeniden_ornekleme": 10000,
+    "tohum": 20261114
+   }
+  ],
+  "karar": [
+   {
+    "olcut": "d_iyilesme_yuzde",
+    "kaynak_tablo": "iyilesme_sahne",
+    "tur": "yuzde_iyilesme",
+    "birim": "%",
+    "ortalama": 98.48,
+    "ga_alt": 98.48,
+    "ga_ust": 98.48,
+    "esik": 0.0,
+    "karar": "uc_lehine",
+    "karar_metni": "uçta mod lehine fark gösterildi",
+    "kalan_cift": 30,
+    "planlanan_cift": 30,
+    "tanimsiz_cift": 0,
+    "kosullu": false,
+    "not": null
+   },
+   {
+    "olcut": "b_iyilesme_yuzde",
+    "kaynak_tablo": "iyilesme_sahne",
+    "tur": "yuzde_iyilesme",
+    "birim": "%",
+    "ortalama": 97.24,
+    "ga_alt": 97.24,
+    "ga_ust": 97.24,
+    "esik": 0.0,
+    "karar": "uc_lehine",
+    "karar_metni": "uçta mod lehine fark gösterildi",
+    "kalan_cift": 30,
+    "planlanan_cift": 30,
+    "tanimsiz_cift": 0,
+    "kosullu": false,
+    "not": null
+   },
+   {
+    "olcut": "t_iyilesme_yuzde",
+    "kaynak_tablo": "iyilesme_sahne",
+    "tur": "yuzde_iyilesme",
+    "birim": "%",
+    "ortalama": 44.97,
+    "ga_alt": 44.95,
+    "ga_ust": 44.99,
+    "esik": 0.0,
+    "karar": "uc_lehine",
+    "karar_metni": "uçta mod lehine fark gösterildi",
+    "kalan_cift": 30,
+    "planlanan_cift": 30,
+    "tanimsiz_cift": 0,
+    "kosullu": false,
+    "not": null
+   },
+   {
+    "olcut": "l_ortanca_fark",
+    "kaynak_tablo": "iyilesme_sahne",
+    "tur": "gecikme_farki",
+    "birim": "s",
+    "ortalama": 79.07,
+    "ga_alt": 79.04,
+    "ga_ust": 79.1,
+    "esik": 0.0,
+    "karar": "uc_lehine",
+    "karar_metni": "uçta mod lehine fark gösterildi",
+    "kalan_cift": 30,
+    "planlanan_cift": 30,
+    "tanimsiz_cift": 0,
+    "kosullu": false,
+    "not": null
+   },
+   {
+    "olcut": "l_p95_fark",
+    "kaynak_tablo": "iyilesme_sahne",
+    "tur": "gecikme_farki",
+    "birim": "s",
+    "ortalama": 149.56,
+    "ga_alt": 149.51,
+    "ga_ust": 149.62,
+    "esik": 0.0,
+    "karar": "uc_lehine",
+    "karar_metni": "uçta mod lehine fark gösterildi",
+    "kalan_cift": 30,
+    "planlanan_cift": 30,
+    "tanimsiz_cift": 0,
+    "kosullu": false,
+    "not": null
+   },
+   {
+    "olcut": "r_fark",
+    "kaynak_tablo": "eslestirme_sahne",
+    "tur": "r_farki",
+    "birim": "puan",
+    "ortalama": 0.0,
+    "ga_alt": 0.0,
+    "ga_ust": 0.0,
+    "esik": -6.67,
+    "karar": "geride_degil",
+    "karar_metni": "uçta mod tespitte merkezi moddan belirgin biçimde geride değil",
+    "kalan_cift": 30,
+    "planlanan_cift": 30,
+    "tanimsiz_cift": 0,
+    "kosullu": false,
+    "not": "operasyonel yeterlilik anlamına gelmez; mutlak R ayrıca raporlanır"
+   }
+  ],
+  "sansurlu_ozet": [
+   {
+    "kapsam": "ucta",
+    "planlanan": 30,
+    "kayitli": 30,
+    "tamamlanan": 30,
+    "tamamlanamayan": 0,
+    "zaman_asimi": 0,
+    "kuyruk_tasmasi": 0,
+    "surec_olumu": 0,
+    "diger": 0,
+    "kayit_yok": 0,
+    "kosullu": false
+   },
+   {
+    "kapsam": "merkezi",
+    "planlanan": 30,
+    "kayitli": 30,
+    "tamamlanan": 30,
+    "tamamlanamayan": 0,
+    "zaman_asimi": 0,
+    "kuyruk_tasmasi": 0,
+    "surec_olumu": 0,
+    "diger": 0,
+    "kayit_yok": 0,
+    "kosullu": false
+   },
+   {
+    "kapsam": "cift",
+    "planlanan": 30,
+    "kayitli": 30,
+    "tamamlanan": 30,
+    "tamamlanamayan": 0,
+    "zaman_asimi": 0,
+    "kuyruk_tasmasi": 0,
+    "surec_olumu": 0,
+    "diger": 0,
+    "kayit_yok": 0,
+    "kosullu": false
+   }
+  ],
+  "sansurlu_cift": [
+   {
+    "sahne_kimligi": "S-TEST-0001",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0002",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0003",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0004",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0005",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0006",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0007",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0008",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0009",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0010",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0011",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0012",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0013",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0014",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0015",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0016",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0017",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0018",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0019",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0020",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0021",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0022",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0023",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0024",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0025",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0026",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0027",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0028",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0029",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   },
+   {
+    "sahne_kimligi": "S-TEST-0030",
+    "ucta": "tamamlandi",
+    "merkezi": "tamamlandi",
+    "ciftte": true
+   }
+  ],
+  "sansurlu_kosu": [],
+  "iyilesme_ozet": [
+   {
+    "olcut": "d_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 16.51,
+    "medyan": 16.52,
+    "en_kucuk": 16.46,
+    "en_buyuk": 16.54
+   },
+   {
+    "olcut": "d_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 1088.28,
+    "medyan": 1088.06,
+    "en_kucuk": 1086.03,
+    "en_buyuk": 1090.71
+   },
+   {
+    "olcut": "d_iyilesme_yuzde",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 98.48,
+    "medyan": 98.48,
+    "en_kucuk": 98.48,
+    "en_buyuk": 98.49
+   },
+   {
+    "olcut": "b_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.69,
+    "medyan": 0.69,
+    "en_kucuk": 0.69,
+    "en_buyuk": 0.69
+   },
+   {
+    "olcut": "b_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 24.98,
+    "medyan": 24.98,
+    "en_kucuk": 24.97,
+    "en_buyuk": 25.0
+   },
+   {
+    "olcut": "b_iyilesme_yuzde",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 97.24,
+    "medyan": 97.24,
+    "en_kucuk": 97.24,
+    "en_buyuk": 97.25
+   },
+   {
+    "olcut": "t_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 191.8,
+    "medyan": 191.84,
+    "en_kucuk": 191.36,
+    "en_buyuk": 192.22
+   },
+   {
+    "olcut": "t_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 348.53,
+    "medyan": 348.57,
+    "en_kucuk": 347.99,
+    "en_buyuk": 349.15
+   },
+   {
+    "olcut": "t_iyilesme_yuzde",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 44.97,
+    "medyan": 44.97,
+    "en_kucuk": 44.84,
+    "en_buyuk": 45.1
+   },
+   {
+    "olcut": "l_ortanca_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.02,
+    "medyan": 0.02,
+    "en_kucuk": 0.02,
+    "en_buyuk": 0.03
+   },
+   {
+    "olcut": "l_ortanca_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 79.1,
+    "medyan": 79.09,
+    "en_kucuk": 78.87,
+    "en_buyuk": 79.24
+   },
+   {
+    "olcut": "l_ortanca_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 79.07,
+    "medyan": 79.07,
+    "en_kucuk": 78.85,
+    "en_buyuk": 79.21
+   },
+   {
+    "olcut": "l_p95_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.03,
+    "medyan": 0.02,
+    "en_kucuk": 0.02,
+    "en_buyuk": 0.03
+   },
+   {
+    "olcut": "l_p95_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 149.59,
+    "medyan": 149.6,
+    "en_kucuk": 149.29,
+    "en_buyuk": 149.91
+   },
+   {
+    "olcut": "l_p95_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 149.56,
+    "medyan": 149.58,
+    "en_kucuk": 149.26,
+    "en_buyuk": 149.89
+   }
+  ],
+  "eslestirme_ozet": [
+   {
+    "olcut": "r_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 99.89,
+    "medyan": 100.0,
+    "en_kucuk": 96.67,
+    "en_buyuk": 100.0
+   },
+   {
+    "olcut": "r_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 99.89,
+    "medyan": 100.0,
+    "en_kucuk": 96.67,
+    "en_buyuk": 100.0
+   },
+   {
+    "olcut": "r_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.0,
+    "medyan": 0.0,
+    "en_kucuk": 0.0,
+    "en_buyuk": 0.0
+   },
+   {
+    "olcut": "insan_r_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 99.78,
+    "medyan": 100.0,
+    "en_kucuk": 93.33,
+    "en_buyuk": 100.0
+   },
+   {
+    "olcut": "insan_r_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 99.78,
+    "medyan": 100.0,
+    "en_kucuk": 93.33,
+    "en_buyuk": 100.0
+   },
+   {
+    "olcut": "insan_r_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.0,
+    "medyan": 0.0,
+    "en_kucuk": 0.0,
+    "en_buyuk": 0.0
+   },
+   {
+    "olcut": "enkaz_r_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 100.0,
+    "medyan": 100.0,
+    "en_kucuk": 100.0,
+    "en_buyuk": 100.0
+   },
+   {
+    "olcut": "enkaz_r_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 100.0,
+    "medyan": 100.0,
+    "en_kucuk": 100.0,
+    "en_buyuk": 100.0
+   },
+   {
+    "olcut": "enkaz_r_fark",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.0,
+    "medyan": 0.0,
+    "en_kucuk": 0.0,
+    "en_buyuk": 0.0
+   },
+   {
+    "olcut": "fp_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 48.57,
+    "medyan": 47.5,
+    "en_kucuk": 39.0,
+    "en_buyuk": 59.0
+   },
+   {
+    "olcut": "fp_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 50.23,
+    "medyan": 46.5,
+    "en_kucuk": 36.0,
+    "en_buyuk": 81.0
+   },
+   {
+    "olcut": "precision_ucta",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.38,
+    "medyan": 0.39,
+    "en_kucuk": 0.34,
+    "en_buyuk": 0.43
+   },
+   {
+    "olcut": "precision_merkezi",
+    "cift_sayisi": 30,
+    "tanimli_sayisi": 30,
+    "tanimsiz_sayisi": 0,
+    "ortalama": 0.38,
+    "medyan": 0.39,
+    "en_kucuk": 0.27,
+    "en_buyuk": 0.45
+   }
+  ]
+ },
+ "dislanan": {
+  "iyilesme_dislanan": [],
+  "eslestirme_dislanan": []
+ }
+}

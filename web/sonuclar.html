@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonuçlar | AEGIS</title>
+<meta name="description" content="Uçta ve merkezi görüntü işlemenin sonuçları: karar tablosu, sahne karşılaştırmaları, güven aralıkları, 60 koşu ve ek ölçüler.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="css/stil.css?v=20261201c">
+<link rel="stylesheet" href="css/grafik.css?v=20261201c">
+<script src="js/ortak.js?v=20261201c"></script>
+<script src="js/grafik.js?v=20261201c" defer></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div id="ust-yer"><noscript><nav class="menu-noscript" aria-label="Ana menü"><strong>AEGIS</strong> <a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></noscript></div>
+<div class="not-bandi" role="note"><p><strong>Bu bir simülasyon deneyidir.</strong> Gerçek uçuş ya da gömülü donanım doğrulaması yoktur. Sonuçlar bu simülasyona özgüdür.</p></div>
+<main id="icerik">
+
+<section class="ust-baslik"><div class="kap">
+<p class="ust-etiket belir">Sonuçlar</p>
+<h1 class="belir">Ölçütler ayrı ayrı, 30 sahne, 60 koşu.</h1>
+<p class="ozet belir gecikme-1">Uçta mod ağ yükünü, görev süresini ve tepki süresini belirgin biçimde azalttı. Hedef tespit oranı iki modda aynı kaldı. Aşağıdaki sayıların hepsi depodaki sonuç tablolarından olduğu gibi alınmıştır.</p>
+</div></section>
+
+<noscript><section class="bolum"><div class="kap"><div class="not-kutu"><p>Bu sayfadaki grafikler ve tablolar JavaScript ile çizilir. Sayıların yazılı özeti için depodaki sonuç raporuna bakılabilir.</p></div></div></section></noscript>
+
+<section class="bolum gri" id="karsilastirma" aria-labelledby="karsilastirma-b"><div class="kap">
+<h2 id="karsilastirma-b" class="belir">Ana karşılaştırma</h2>
+<p class="soluk belir">Her kartta uçta ve merkezi mod, 30 sahnenin ortalaması olarak yan yana verilir. Altındaki satır, sahne düzeyindeki farkı ve %95 bootstrap (yeniden örnekleme) güven aralığını (GA) gösterir. Ölçütler ayrı ayrı değerlendirilir. Tek bir ortak başarı kararı yoktur.</p>
+<div id="kartlar"><p class="yukleniyor">Veriler yükleniyor.</p></div>
+<p class="soluk kucuk not-orta belir">Ağ yükündeki azalma, sıkıştırılmamış ham görüntü gönderen merkezi mimariye göredir. Sıkıştırılmış görüntü gönderen bir mimari için geçerli sayılamaz. Merkezi modda görev süresi, ham görüntülerin hattan geçiş süresine bağlıdır. Kareler atılmaz, kuyrukta bekler. L'nin onlarca saniyeye çıkması bu birikimden kaynaklanır.</p>
+</div></section>
+
+<section class="bolum" id="avantaj" aria-labelledby="avantaj-b"><div class="kap">
+<h2 id="avantaj-b" class="belir">Uçta modun avantajı</h2>
+<p class="soluk belir">Çubuk uzunluğu, sahne düzeyindeki yüzde iyileşmedir: (merkezi − uçta) / merkezi. L ve R için yüzde verilmez. Bu ölçütlerde fark kendi biriminde gösterilir.</p>
+<div id="g-avantaj" class="belir"><p class="yukleniyor">Veriler yükleniyor.</p></div>
+</div></section>
+
+<section class="bolum gri" id="sahneler" aria-labelledby="sahneler-b"><div class="kap">
+<h2 id="sahneler-b" class="belir">Sahneler arası değişkenlik</h2>
+<p class="soluk belir">Aynı ölçütler 30 sahnede ne kadar değişti? Aşağıda sahneler arasındaki aralık verilir.</p>
+<div id="g-sahne" class="belir"><p class="yukleniyor">Veriler yükleniyor.</p></div>
+</div></section>
+
+<section class="bolum" id="aralik" aria-labelledby="aralik-b"><div class="kap">
+<h2 id="aralik-b" class="belir">Güven aralıkları</h2>
+<p class="soluk belir">Karar kuralı, her ölçüt için sahne düzeyindeki farkın %95 bootstrap aralığına bakar. Aralık tamamen 0'ın üstündeyse uçta mod lehine fark gösterilmiş sayılır. R için karar, aralığın −6,67 puanlık eşiğe göre konumuna bağlıdır.</p>
+<div id="g-ga" class="belir"><p class="yukleniyor">Veriler yükleniyor.</p></div>
+</div></section>
+
+<section class="bolum gri" id="tespit" aria-labelledby="tespit-b"><div class="kap">
+<h2 id="tespit-b" class="belir">Tespit ve ağ hızı</h2>
+<div class="g-cift">
+<div id="g-r" class="belir"><p class="yukleniyor">Veriler yükleniyor.</p></div>
+<div id="g-b" class="belir"><p class="yukleniyor">Veriler yükleniyor.</p></div>
+</div>
+</div></section>
+
+<section class="bolum" id="kosular" aria-labelledby="kosular-b"><div class="kap">
+<h2 id="kosular-b" class="belir">60 koşu</h2>
+<p class="soluk belir">Her satır tek bir koşudur. Başlığa tıklayarak tabloyu sıralayabilir, kutuya sahne, mod ya da koşu kimliği yazarak süzebilirsiniz.</p>
+<div id="kosu-yer" class="belir"><p class="yukleniyor">Veriler yükleniyor.</p></div>
+</div></section>
+
+<section class="bolum gri" id="ek-olcumler" aria-labelledby="ek-b"><div class="kap">
+<h2 id="ek-b" class="belir">Ek ölçüler</h2>
+<p class="soluk belir">Bu ölçüler karar kuralına girmez. Yalnızca ölçülür ve gösterilir. Amaç, karar tablosundaki farkların başka bir bozulmadan kaynaklanıp kaynaklanmadığına bakmaktır.</p>
+<div id="ek-yer"><p class="yukleniyor">Veriler yükleniyor.</p></div>
+</div></section>
+
+<section class="bolum" id="sinirlar" aria-labelledby="sinirlar-b"><div class="kap dar belir">
+<h2 id="sinirlar-b">Sınırlar</h2>
+<ul class="sade">
+<li>Model yalnız Gazebo görüntüleriyle eğitildi ve sentetik sahnelerde sınandı. Tespit sonuçları gerçek görüntülere genellenemez.</li>
+<li>Ağ yalnız bir kapasite sınırı olarak emüle edildi. Kablosuz ortamdaki paket kaybı, gecikme değişkenliği ve menzil modellenmedi.</li>
+<li>Bütün sistem tek bilgisayarda çalıştı. Üç İHA'nın çıkarımı ve yer istasyonu aynı GPU'yu paylaştı. Bu, gerçek İHA'lardaki ayrık gömülü işlemcileri temsil etmez.</li>
+<li>Sonuçlar bu simülasyona özgüdür. Operasyonel yeterlilik iddiası kurulmaz.</li>
+</ul>
+<p class="soluk kucuk">Güven aralıkları çok dardır, çünkü sahneler arası değişkenlik bu simülasyonda çok küçüktür. Bu aralıklar gerçek ortamdaki değişkenliği temsil etmez. Deney tasarımı için <a href="deneyler.html">Deneyler</a> sayfasına, ölçümün nasıl yapıldığı için <a href="onizleme.html#olcum">Önizleme</a> sayfasına bakılabilir.</p>
+</div></section>
+
+</main>
+<div id="alt-yer"><noscript><footer class="alt-bilgi"><div class="kap"><p>Bu bir simülasyon deneyidir. Gerçek uçuş ya da gömülü donanım doğrulaması yoktur.</p><nav aria-label="Alt bilgi menüsü"><a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></div></footer></noscript></div>
+
+</body>
+</html>

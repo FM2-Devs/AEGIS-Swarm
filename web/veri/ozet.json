@@ -1,0 +1,159 @@
+{
+ "kaynak": "sonuclar/sonuc_raporu.md (Sonuçlar bölümü)",
+ "aciklama": "Ana karşılaştırma tablosu; uçta ve merkezi sütunları 30 sahnenin ortalamasıdır.",
+ "sahne_sayisi": 30,
+ "kosu_sayisi": 60,
+ "olcutler": [
+  {
+   "kod": "D",
+   "olcut_metni": "D, toplam ağ veri yükü",
+   "ad": "toplam ağ veri yükü",
+   "ucta": {
+    "deger": 16.51,
+    "birim": "MB",
+    "gosterim": "16,51 MB"
+   },
+   "merkezi": {
+    "deger": 1088.28,
+    "birim": "MB",
+    "gosterim": "1088,28 MB"
+   },
+   "fark": {
+    "deger": 98.48,
+    "birim": "%",
+    "gosterim": "%98,48 [98,48; 98,48]",
+    "ga_alt": 98.48,
+    "ga_ust": 98.48
+   },
+   "karar_metni": "uçta mod lehine fark gösterildi",
+   "birim": "MB",
+   "fark_turu": "yuzde_iyilesme"
+  },
+  {
+   "kod": "B",
+   "olcut_metni": "B, ortalama ağ trafik hızı",
+   "ad": "ortalama ağ trafik hızı",
+   "ucta": {
+    "deger": 0.69,
+    "birim": "Mbit/s",
+    "gosterim": "0,69 Mbit/s"
+   },
+   "merkezi": {
+    "deger": 24.98,
+    "birim": "Mbit/s",
+    "gosterim": "24,98 Mbit/s"
+   },
+   "fark": {
+    "deger": 97.24,
+    "birim": "%",
+    "gosterim": "%97,24 [97,24; 97,25]",
+    "ga_alt": 97.24,
+    "ga_ust": 97.25
+   },
+   "karar_metni": "uçta mod lehine fark gösterildi",
+   "birim": "Mbit/s",
+   "fark_turu": "yuzde_iyilesme"
+  },
+  {
+   "kod": "T",
+   "olcut_metni": "T, toplam görev süresi",
+   "ad": "toplam görev süresi",
+   "ucta": {
+    "deger": 191.8,
+    "birim": "s",
+    "gosterim": "191,80 s"
+   },
+   "merkezi": {
+    "deger": 348.53,
+    "birim": "s",
+    "gosterim": "348,53 s"
+   },
+   "fark": {
+    "deger": 44.97,
+    "birim": "%",
+    "gosterim": "%44,97 [44,95; 44,99]",
+    "ga_alt": 44.95,
+    "ga_ust": 44.99
+   },
+   "karar_metni": "uçta mod lehine fark gösterildi",
+   "birim": "s",
+   "fark_turu": "yuzde_iyilesme"
+  },
+  {
+   "kod": "L_ortanca",
+   "olcut_metni": "L, uçtan uca tepki süresi, ortanca",
+   "ad": "uçtan uca tepki süresi, ortanca",
+   "ucta": {
+    "deger": 0.024,
+    "birim": "s",
+    "gosterim": "0,024 s"
+   },
+   "merkezi": {
+    "deger": 79.1,
+    "birim": "s",
+    "gosterim": "79,10 s"
+   },
+   "fark": {
+    "deger": 79.07,
+    "birim": "s",
+    "gosterim": "79,07 s [79,04; 79,10]",
+    "ga_alt": 79.04,
+    "ga_ust": 79.1
+   },
+   "karar_metni": "uçta mod lehine fark gösterildi",
+   "birim": "s",
+   "fark_turu": "saniye_fark_merkezi_eksi_ucta"
+  },
+  {
+   "kod": "L_p95",
+   "olcut_metni": "L, 95. yüzdelik",
+   "ad": "95. yüzdelik",
+   "ucta": {
+    "deger": 0.027,
+    "birim": "s",
+    "gosterim": "0,027 s"
+   },
+   "merkezi": {
+    "deger": 149.59,
+    "birim": "s",
+    "gosterim": "149,59 s"
+   },
+   "fark": {
+    "deger": 149.56,
+    "birim": "s",
+    "gosterim": "149,56 s [149,51; 149,62]",
+    "ga_alt": 149.51,
+    "ga_ust": 149.62
+   },
+   "karar_metni": "uçta mod lehine fark gösterildi",
+   "birim": "s",
+   "fark_turu": "saniye_fark_merkezi_eksi_ucta"
+  },
+  {
+   "kod": "R",
+   "olcut_metni": "R, görev düzeyinde hedef tespit oranı",
+   "ad": "görev düzeyinde hedef tespit oranı",
+   "ucta": {
+    "deger": 99.89,
+    "birim": "%",
+    "gosterim": "%99,89"
+   },
+   "merkezi": {
+    "deger": 99.89,
+    "birim": "%",
+    "gosterim": "%99,89"
+   },
+   "fark": {
+    "deger": 0.0,
+    "birim": "puan",
+    "gosterim": "0,00 puan [0,00; 0,00] (eşik −6,67)",
+    "ga_alt": 0.0,
+    "ga_ust": 0.0,
+    "esik": -6.67
+   },
+   "karar_metni": "uçta mod tespitte merkezi moddan belirgin biçimde geride değil",
+   "birim": "%",
+   "fark_turu": "puan_fark"
+  }
+ ]
+}

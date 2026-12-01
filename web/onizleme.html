@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Önizleme | AEGIS</title>
+<meta name="description" content="Gösterim kaydı ve D, B, T, L, R ölçütlerinin nasıl ölçüldüğünü anlatan adım adım animasyon.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="css/stil.css?v=20261201c">
+<link rel="stylesheet" href="css/grafik.css?v=20261201c">
+<script src="js/ortak.js?v=20261201c"></script>
+<script src="js/olcum_animasyon.js?v=20261201c" defer></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div id="ust-yer"><noscript><nav class="menu-noscript" aria-label="Ana menü"><strong>AEGIS</strong> <a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></noscript></div>
+<div class="not-bandi" role="note"><p><strong>Bu bir simülasyon deneyidir.</strong> Gerçek uçuş ya da gömülü donanım doğrulaması yoktur. Sonuçlar bu simülasyona özgüdür.</p></div>
+<main id="icerik">
+
+<section class="ust-baslik"><div class="kap">
+<p class="ust-etiket belir">Önizleme</p>
+<h1 class="belir">Panel ve ölçüm yöntemi.</h1>
+<p class="ozet belir gecikme-1">Görev panelinin gösterim kaydı ve D, B, T, L, R ölçütlerinin adım adım nasıl ölçüldüğü.</p>
+</div></section>
+
+<section class="bolum gri" id="kayit" aria-labelledby="kayit-b"><div class="kap">
+<h2 id="kayit-b" class="belir">Gösterim kaydı</h2>
+<div class="video-yer">
+<div class="belir">
+<div class="g-denetim" role="group" aria-label="Gösterilecek kayıt">
+<div class="sekmeler">
+<button type="button" class="sekme" data-video="ucta" aria-pressed="true">Uçta</button>
+<button type="button" class="sekme" data-video="merkezi" aria-pressed="false">Merkezi</button>
+</div>
+</div>
+<div class="video-kutu">
+<video id="onizleme-video" muted playsinline controls preload="metadata" aria-label="Uçta mod gösterim kaydı"></video>
+<div id="video-yok" class="video-yok" hidden role="status">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>
+<strong>Kayıt yüklenemedi</strong>
+<span><span id="video-yok-mod">Uçta mod kaydı</span> açılamadı. Sayfayı yenileyip yeniden deneyin.</span>
+</div>
+<noscript><div class="video-yok"><strong>Kayıt oynatmak için JavaScript gerekir</strong></div></noscript>
+</div>
+<p class="video-not">Sessiz kayıt. Gösterim amaçlıdır, ölçüm koşusu değildir.</p>
+</div>
+<div class="video-metin belir gecikme-1">
+<div>
+<h3>Panelde ne görünür?</h3>
+<ul class="sade">
+<li><strong>Üstte üç İHA kamerası.</strong> Uçta modda çıkarım İHA üzerinde yapılır, tespit kutuları kare üzerinde görünür. Merkezi modda görüntü yer istasyonuna gider, kameralarda kutu yoktur.</li>
+<li><strong>Solda harita.</strong> Hedefler, tespitler, nihai raporlar, İHA izleri ve üç şerit.</li>
+<li><strong>Yer istasyonu.</strong> En son işlenen kare, kareden sonuca geçen süre ve ağ kuyruğu. Merkezi modda kuyruk dolar ve tarama bittikten sonra da boşalmaya devam eder.</li>
+<li><strong>Bulunan hedef ve ölçütler.</strong> İnsan ve enkaz sayacı ile D, T, B, L değerleri koşu sürerken güncellenir.</li>
+</ul>
+</div>
+<div>
+<h3>Kayıtları okurken</h3>
+<ul class="sade">
+<li>İki kayıt da aynı sahnenin (S-TEST-0001) gösterim koşusudur. Rota, model ve çıkarım ayarları aynıdır.</li>
+<li>Videolar gerçek hızda değildir: hazırlık 2 kat, tarama 4 kat hızlandırıldı, bitiş kartı gerçek hızda. Panelin saati ve sayaçları koşunun kendi süresini gösterir, videonun süresini değil.</li>
+<li>Bu kayıtlar ölçüm koşusu değildir. Karşılaştırma için <a href="sonuclar.html">Sonuçlar</a> sayfasındaki 30 sahnelik değerlere bakılmalıdır.</li>
+</ul>
+<p class="soluk">Videonun üstündeki düğmelerle uçta ve merkezi mod kayıtları arasında geçebilirsiniz.</p>
+</div>
+</div>
+</div></section>
+
+<section class="bolum" id="olcum" aria-labelledby="olcum-b"><div class="kap">
+<h2 id="olcum-b" class="belir">Nasıl ölçülür?</h2>
+<p class="soluk dar belir">Beş ölçüt aynı koşudan, aynı iki yayım anı arasında ölçülür. Animasyon bütün adımları sırayla oynatır. Üstteki düğmelerle yalnız bir ölçütü de izleyebilirsiniz. Tanımların yazılı hâli <a href="deneyler.html#olcutler">Deneyler</a> sayfasındadır.</p>
+<div id="olcum-animasyon" class="belir"><p class="yukleniyor">Örnek koşu verisi yükleniyor.</p></div>
+<noscript><div class="not-kutu"><p>Animasyon JavaScript ile çalışır. Ölçütlerin yazılı tanımı için <a href="deneyler.html#olcutler">Deneyler</a> sayfasına bakılabilir.</p></div></noscript>
+</div></section>
+
+</main>
+<div id="alt-yer"><noscript><footer class="alt-bilgi"><div class="kap"><p>Bu bir simülasyon deneyidir. Gerçek uçuş ya da gömülü donanım doğrulaması yoktur.</p><nav aria-label="Alt bilgi menüsü"><a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></div></footer></noscript></div>
+
+</body>
+</html>

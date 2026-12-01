@@ -1,0 +1,188 @@
+{
+  "surum": 1,
+  "tur": "hedef_listesi",
+  "sahne_kimligi": "S-TEST-0023",
+  "bolum": "test",
+  "hedefler": [
+    {
+      "kimlik": "H01",
+      "sinif": "insan",
+      "x": -19.75,
+      "y": -137.37
+    },
+    {
+      "kimlik": "H02",
+      "sinif": "insan",
+      "x": 81.97,
+      "y": -128.43
+    },
+    {
+      "kimlik": "H03",
+      "sinif": "insan",
+      "x": 93.19,
+      "y": -126.83
+    },
+    {
+      "kimlik": "H04",
+      "sinif": "insan",
+      "x": -41.29,
+      "y": -120.89
+    },
+    {
+      "kimlik": "H05",
+      "sinif": "insan",
+      "x": 95.41,
+      "y": -108.09
+    },
+    {
+      "kimlik": "H06",
+      "sinif": "insan",
+      "x": -46.58,
+      "y": -101.67
+    },
+    {
+      "kimlik": "H07",
+      "sinif": "insan",
+      "x": 88.88,
+      "y": -90.4
+    },
+    {
+      "kimlik": "H08",
+      "sinif": "insan",
+      "x": 67.9,
+      "y": -59.93
+    },
+    {
+      "kimlik": "H09",
+      "sinif": "insan",
+      "x": -93.95,
+      "y": -49.53
+    },
+    {
+      "kimlik": "H10",
+      "sinif": "insan",
+      "x": 139.63,
+      "y": -24.44
+    },
+    {
+      "kimlik": "H11",
+      "sinif": "insan",
+      "x": 63.47,
+      "y": -5.36
+    },
+    {
+      "kimlik": "H12",
+      "sinif": "insan",
+      "x": -75.78,
+      "y": 12.45
+    },
+    {
+      "kimlik": "H13",
+      "sinif": "insan",
+      "x": -122.84,
+      "y": 35.02
+    },
+    {
+      "kimlik": "H14",
+      "sinif": "insan",
+      "x": -45.17,
+      "y": 57.98
+    },
+    {
+      "kimlik": "H15",
+      "sinif": "insan",
+      "x": 113.11,
+      "y": 78.81
+    },
+    {
+      "kimlik": "H16",
+      "sinif": "enkaz",
+      "x": 132.2,
+      "y": -143.1
+    },
+    {
+      "kimlik": "H17",
+      "sinif": "enkaz",
+      "x": -115.71,
+      "y": -126.72
+    },
+    {
+      "kimlik": "H18",
+      "sinif": "enkaz",
+      "x": -83.9,
+      "y": -125.92
+    },
+    {
+      "kimlik": "H19",
+      "sinif": "enkaz",
+      "x": 115.21,
+      "y": -110.84
+    },
+    {
+      "kimlik": "H20",
+      "sinif": "enkaz",
+      "x": -76.6,
+      "y": -81.76
+    },
+    {
+      "kimlik": "H21",
+      "sinif": "enkaz",
+      "x": 8.8,
+      "y": -79.59
+    },
+    {
+      "kimlik": "H22",
+      "sinif": "enkaz",
+      "x": -62.11,
+      "y": -46.89
+    },
+    {
+      "kimlik": "H23",
+      "sinif": "enkaz",
+      "x": -123.65,
+      "y": -45.53
+    },
+    {
+      "kimlik": "H24",
+      "sinif": "enkaz",
+      "x": 0.67,
+      "y": -17.96
+    },
+    {
+      "kimlik": "H25",
+      "sinif": "enkaz",
+      "x": 99.51,
+      "y": -11.56
+    },
+    {
+      "kimlik": "H26",
+      "sinif": "enkaz",
+      "x": 100.26,
+      "y": 54.15
+    },
+    {
+      "kimlik": "H27",
+      "sinif": "enkaz",
+      "x": 131.17,
+      "y": 55.51
+    },
+    {
+      "kimlik": "H28",
+      "sinif": "enkaz",
+      "x": -77.03,
+      "y": 70.4
+    },
+    {
+      "kimlik": "H29",
+      "sinif": "enkaz",
+      "x": -76.26,
+      "y": 100.24
+    },
+    {
+      "kimlik": "H30",
+      "sinif": "enkaz",
+      "x": 8.39,
+      "y": 122.11
+    }
+  ]
+}

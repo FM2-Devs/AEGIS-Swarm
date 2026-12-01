@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Bütün DDS katılımcılarının (3 araç ve yer istasyonu) kullandığı tek Fast DDS profili.
+  Biçim: Fast DDS 2.14 (ros-jazzy-fastrtps 2.14.x) XML profili.
+
+  Profilin yaptıkları:
+    - Yerleşik taşımalar kapalıdır, yalnız UDPv4 kullanılır (paylaşımlı bellek yoktur).
+    - Data-sharing ve intraprocess teslimi kapalıdır, mesaj her zaman UDP üzerinden gider.
+    - Katılımcı yalnız sürü ağı (10.10.0.0/24) adreslerini kullanır.
+    - Keşif SIMPLE'dır. Çoklu yayın konumu tanımlanmaz ve eşler sabit bir tek yayın listesidir.
+
+  Adresler yapilandirma/deney.env dosyasındaki UAV1_ADDR, UAV2_ADDR, UAV3_ADDR ve GCS_ADDR değerlerinin kopyasıdır.
+  İki dosyanın tutarlılığı kurulum doğrulamasında denetlenir.
+
+  Beyaz liste dört sürü adresinin hepsini içerir. Aynı makinede (lo) iki katılımcı, yalnız kendi adresi beyaz listedeyse
+  birbirini bulamaz, çünkü Fast DDS yerel uzak konumu 127.0.0.1'e çevirip düşürür.
+  Her süreç, SWARM_BIND_ADDR ortam değişkeniyle yalnız ilan edilen kendi konumunu seçer
+  (Fast DDS XML'deki ${DEĞİŞKEN} yer tutucusu). Böylece profil dosyası tek kalır. Değişken tanımsızsa Fast DDS bir hata satırı
+  basar ve profili hiç yüklemeden varsayılan ayarlara döner. Bu yüzden değişkeni başlatıcı her zaman açıkça verir.
+-->
+<profiles xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+
+  <transport_descriptors>
+    <transport_descriptor>
+      <transport_id>swarm_udp4</transport_id>
+      <type>UDPv4</type>
+      <interfaceWhiteList>
+        <address>10.10.0.1</address>
+        <address>10.10.0.2</address>
+        <address>10.10.0.3</address>
+        <address>10.10.0.10</address>
+      </interfaceWhiteList>
+    </transport_descriptor>
+  </transport_descriptors>
+
+  <participant profile_name="swarm_participant" is_default_profile="true">
+    <rtps>
+      <!-- İlan edilen veri konumu yalnız sürecin kendi adresidir. -->
+      <defaultUnicastLocatorList>
+        <locator><udpv4><address>${SWARM_BIND_ADDR}</address></udpv4></locator>
+      </defaultUnicastLocatorList>
+      <useBuiltinTransports>false</useBuiltinTransports>
+      <userTransports>
+        <transport_id>swarm_udp4</transport_id>
+      </userTransports>
+      <builtin>
+        <discovery_config>
+          <discoveryProtocol>SIMPLE</discoveryProtocol>
+        </discovery_config>
+        <!-- İlan edilen keşif konumu yalnız sürecin kendi adresidir. Konum açıkça verilince varsayılan 239.255.0.1 alıcı soketi ve grup üyeliği de açılmaz. -->
+        <metatrafficUnicastLocatorList>
+          <locator><udpv4><address>${SWARM_BIND_ADDR}</address></udpv4></locator>
+        </metatrafficUnicastLocatorList>
+        <initialPeersList>
+          <locator><udpv4><address>10.10.0.1</address></udpv4></locator>
+          <locator><udpv4><address>10.10.0.2</address></udpv4></locator>
+          <locator><udpv4><address>10.10.0.3</address></udpv4></locator>
+          <locator><udpv4><address>10.10.0.10</address></udpv4></locator>
+        </initialPeersList>
+      </builtin>
+    </rtps>
+  </participant>
+
+  <publisher profile_name="swarm_publisher" is_default_profile="true">
+    <qos>
+      <data_sharing>
+        <kind>OFF</kind>
+      </data_sharing>
+    </qos>
+  </publisher>
+
+  <subscriber profile_name="swarm_subscriber" is_default_profile="true">
+    <qos>
+      <data_sharing>
+        <kind>OFF</kind>
+      </data_sharing>
+    </qos>
+  </subscriber>
+
+  <library_settings>
+    <intraprocess_delivery>OFF</intraprocess_delivery>
+  </library_settings>
+
+</profiles>

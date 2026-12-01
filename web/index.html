@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genel bakış | AEGIS</title>
+<meta name="description" content="Uçta ve merkezi görüntü işlemenin karşılaştırıldığı İHA sürüsü simülasyon deneyi.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="css/stil.css?v=20261201c">
+<script src="js/ortak.js?v=20261201c"></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div id="ust-yer"><noscript><nav class="menu-noscript" aria-label="Ana menü"><strong>AEGIS</strong> <a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></noscript></div>
+<div class="not-bandi" role="note"><p><strong>Bu bir simülasyon deneyidir.</strong> Gerçek uçuş ya da gömülü donanım doğrulaması yoktur. Sonuçlar bu simülasyona özgüdür.</p></div>
+<main id="icerik">
+
+<section class="ust-baslik"><div class="kap">
+<p class="ust-etiket belir">AEGIS</p>
+<p class="acilim belir"><strong>Autonomous Edge-AI Grid-Independent Intelligent Swarm</strong><span>Otonom Uçta Yapay Zekâ Destekli, Şebekeden Bağımsız Akıllı Sürü</span></p>
+<h1 class="belir">Görüntü uçta mı, merkezde mi işlenmeli?</h1>
+<p class="ozet belir gecikme-1">Üç İHA'lık sürü, afet bölgesindeki yıkık bir şehirde insan ve enkaz arar. Görüntüyü her İHA'da işlemek, <span style="white-space:nowrap">25 Mbit/s'lik</span> ortak ağdan geçen veriyi, ham görüntüyü yer istasyonuna gönderen mimariye göre %98,48 azalttı. Hedef tespit oranı iki modda aynı kaldı.</p>
+<div class="dugme-sira belir gecikme-2"><a class="dugme" href="sonuclar.html">Sonuçlara bak</a><a class="dugme ikincil" href="mimari.html">Mimariyi incele</a></div>
+</div></section>
+
+<section class="bolum gri" aria-labelledby="rakamlar-b"><div class="kap">
+<h2 id="rakamlar-b" class="belir">Başlıca ölçütler, otuz sahne</h2>
+<p class="soluk belir dar">Aşağıdaki değerler sahne düzeyindedir. 30 test sahnesinin her biri iki modda koşuldu (toplam 60 koşu). Ölçütler ayrı ayrı değerlendirilir. Tek bir ortak başarı kararı yoktur. Ağ trafik hızı (B) ve diğer ölçütler <a href="sonuclar.html">Sonuçlar</a> sayfasındadır.</p>
+<div class="izgara iki">
+<div class="kart rakam-kart belir"><span class="rakam-ad">D, ağ veri yükü</span>
+<span class="rakam"><span data-sayac="98.48" data-ondalik="2" data-onek="%">%98,48</span></span>
+<p class="rakam-alt">azalma. Sahne ortalaması uçta 16,51 MB, merkezi modda 1.088,28 MB.</p></div>
+<div class="kart rakam-kart belir gecikme-1"><span class="rakam-ad">T, toplam görev süresi</span>
+<span class="rakam"><span data-sayac="44.97" data-ondalik="2" data-onek="%">%44,97</span></span>
+<p class="rakam-alt">kısalma. Sahne ortalaması uçta 191,80 s, merkezi modda 348,53 s.</p></div>
+<div class="kart rakam-kart belir gecikme-2"><span class="rakam-ad">L, uçtan uca tepki süresi (ortanca)</span>
+<span class="rakam-alt karsi">uçta modda</span>
+<span class="rakam orta"><span data-sayac="0.024" data-ondalik="3" data-sonek=" s">0,024 s</span></span>
+<span class="rakam-alt karsi">merkezi modda</span>
+<span class="rakam orta"><span data-sayac="79.10" data-ondalik="2" data-sonek=" s">79,10 s</span></span>
+<p class="rakam-alt">Kare üretilmesinden sonucun yer istasyonunda kullanılabilir olmasına kadar geçen süre.</p></div>
+<div class="kart rakam-kart belir gecikme-1">
+<span class="rakam-ad">R, hedef tespit oranı</span>
+<span class="rakam"><span data-sayac="99.89" data-ondalik="2" data-onek="%">%99,89</span> <small>iki modda da</small></span>
+<p class="rakam-alt">İki mod 30 sahnenin hepsinde aynı hedefleri buldu. 900 hedeften yalnız biri iki modda da kaçırıldı. Bu, uçta modun yeterli olduğu anlamına gelmez. Precision (kesinlik) iki modda da düşüktür (yaklaşık 0,38), çünkü büyük enkaz hedefleri birden çok tespit üretir.</p></div>
+</div>
+</div></section>
+
+<section class="bolum"><div class="kap">
+<h2 class="belir">Soru</h2>
+<div class="dar belir giris-orta">
+<p>Afet bölgesinde ağ altyapısı yoktur. Sürü, görüntüleri yer istasyonuna taşımak yerine her İHA'da işlerse ne kazanılır?</p>
+<p>Bu depo, soruyu yanıtlayan deneyin yazılımını, verisini ve sonuçlarını içerir. İki mimari aynı sahne, rota, model ve çıkarım ayarlarıyla karşılaştırıldı.</p>
+</div>
+<div class="izgara iki" style="margin-top:2rem">
+<div class="kart belir"><h3>Uçta</h3><p>Her İHA görüntüyü kendi üzerinde işler. Yer istasyonuna yalnız sonuçlar, durum ve görev iletileri gider.</p></div>
+<div class="kart belir gecikme-1"><h3>Merkezi</h3><p>İHA'lar sıkıştırılmamış ham görüntüyü yer istasyonuna gönderir. Çıkarım orada yapılır.</p></div>
+</div></div></section>
+
+<section class="bolum gri"><div class="kap">
+<h2 class="belir">Sitede neler var</h2>
+<div class="izgara uc">
+<a class="kart belir" href="mimari.html" style="text-decoration:none"><h3>Mimari</h3><p class="soluk">Sürü, yer istasyonu ve ağ. İki mimarinin veri yolu yan yana.</p></a>
+<a class="kart belir gecikme-1" href="dunyalar.html" style="text-decoration:none"><h3>Dünyalar</h3><p class="soluk">Bir test sahnesinin haritası: yollar, binalar, hedefler ve üç şerit.</p></a>
+<a class="kart belir gecikme-2" href="deneyler.html" style="text-decoration:none"><h3>Deneyler</h3><p class="soluk">Deney tasarımı, ölçütler, kilitli ayarlar ve istatistik yöntemi.</p></a>
+<a class="kart belir" href="sonuclar.html" style="text-decoration:none"><h3>Sonuçlar</h3><p class="soluk">Karar tablosu, sahne karşılaştırmaları, güven aralıkları ve 60 koşunun tablosu.</p></a>
+<a class="kart belir gecikme-1" href="onizleme.html" style="text-decoration:none"><h3>Önizleme</h3><p class="soluk">Gösterim kaydı ve D, B, T, L, R ölçütlerinin nasıl ölçüldüğünü anlatan adım adım animasyon.</p></a>
+<a class="kart belir gecikme-2" href="yeniden-uret.html" style="text-decoration:none"><h3>Yeniden üret</h3><p class="soluk">Kurulum ve doğrulama adımları.</p></a>
+</div></div></section>
+
+<section class="bolum"><div class="kap dar belir">
+<h2>Sınırlar</h2>
+<ul class="sade">
+<li>Model yalnız Gazebo görüntüleriyle eğitildi ve sentetik sahnelerde sınandı. Tespit sonuçları gerçek görüntülere genellenemez.</li>
+<li>Ağ yalnız bir kapasite sınırı olarak emüle edildi. Kablosuz ortamdaki paket kaybı, gecikme değişkenliği ve menzil modellenmedi.</li>
+<li>Bütün sistem tek bilgisayarda çalıştı. Üç İHA'nın çıkarımı ve yer istasyonu aynı GPU'yu paylaştı. Bu, gerçek İHA'lardaki ayrık gömülü işlemcileri temsil etmez.</li>
+<li>Ağ yükündeki azalma, sıkıştırılmamış ham görüntü gönderen merkezi mimariye göredir. Sıkıştırılmış görüntü gönderen bir mimari için geçerli sayılamaz.</li>
+</ul>
+<p class="soluk kucuk">Ayrıntı için <a href="deneyler.html#sinirlar">deney sayfasındaki sınırlar bölümüne</a> bakılabilir.</p>
+</div></section>
+
+</main>
+<div id="alt-yer"><noscript><footer class="alt-bilgi"><div class="kap"><p>Bu bir simülasyon deneyidir. Gerçek uçuş ya da gömülü donanım doğrulaması yoktur.</p><nav aria-label="Alt bilgi menüsü"><a href="index.html">Genel bakış</a> <a href="mimari.html">Mimari</a> <a href="dunyalar.html">Dünyalar</a> <a href="deneyler.html">Deneyler</a> <a href="sonuclar.html">Sonuçlar</a> <a href="onizleme.html">Önizleme</a> <a href="yeniden-uret.html">Yeniden üret</a></nav></div></footer></noscript></div>
+
+</body>
+</html>

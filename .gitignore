@@ -1,0 +1,17 @@
+# Çalışma ortamı (kurulum betikleri oluşturur)
+.venv
+.venv-px4
+__pycache__/
+*.pyc
+
+# Kurulumda indirilen ve derlenen bileşenler
+third_party
+build/
+install/
+log/
+
+# Çalışırken üretilen dosyalar: koşu kayıtları, üretilen sahneler, indirilen varlıklar, model ağırlıkları
+.generated/
+*.pt
+*.onnx
+*.log

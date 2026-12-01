@@ -1,0 +1,211 @@
+{
+  "sahne_kimligi": "S-TEST-0001",
+  "not": "Gazebo'dan alınmış sentetik görüntüler; gerçek fotoğraf değildir.",
+  "gorseller": [
+    {
+      "dosya": "hava.jpg",
+      "baslik": "Yıkık şehir alanı, yüksekten eğik bakış",
+      "sahne_kimligi": "S-TEST-0001",
+      "kamera": {
+        "konum_m": [
+          35.55,
+          -123.16,
+          150.0
+        ],
+        "bakis_noktasi_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_derece": 106.1,
+        "pitch_derece": 49.48,
+        "yatay_gorus_acisi_rad": 1.3
+      },
+      "cozunurluk": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "dosya": "hava_2.jpg",
+      "baslik": "Yıkık şehir alanı, yüksekten eğik bakış",
+      "sahne_kimligi": "S-TEST-0001",
+      "kamera": {
+        "konum_m": [
+          -108.35,
+          -11.58,
+          105.0
+        ],
+        "bakis_noktasi_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_derece": 6.1,
+        "pitch_derece": 43.94,
+        "yatay_gorus_acisi_rad": 1.3
+      },
+      "cozunurluk": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "dosya": "sokak.jpg",
+      "baslik": "Yıkık şehir sokağı ve binalar, alçak irtifa",
+      "sahne_kimligi": "S-TEST-0001",
+      "kamera": {
+        "konum_m": [
+          17.3,
+          -151.0,
+          3.5
+        ],
+        "bakis_noktasi_m": [
+          17.3,
+          -61.0,
+          -6.0
+        ],
+        "yaw_derece": 90.0,
+        "pitch_derece": 6.03,
+        "yatay_gorus_acisi_rad": 1.3
+      },
+      "cozunurluk": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "dosya": "sokak_2.jpg",
+      "baslik": "Yıkık şehir sokağı ve binalar, alçak irtifa",
+      "sahne_kimligi": "S-TEST-0001",
+      "kamera": {
+        "konum_m": [
+          12.3,
+          -116.0,
+          5.95
+        ],
+        "bakis_noktasi_m": [
+          12.3,
+          -26.0,
+          -6.0
+        ],
+        "yaw_derece": 90.0,
+        "pitch_derece": 7.56,
+        "yatay_gorus_acisi_rad": 1.3
+      },
+      "cozunurluk": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "dosya": "insanlar.jpg",
+      "baslik": "Enkaz çevresindeki insan hedefleri, yakın plan",
+      "sahne_kimligi": "S-TEST-0001",
+      "kamera": {
+        "konum_m": [
+          151.36,
+          58.21,
+          4.13
+        ],
+        "bakis_noktasi_m": [
+          136.89,
+          66.19,
+          1.0
+        ],
+        "yaw_derece": 151.1,
+        "pitch_derece": 10.73,
+        "yatay_gorus_acisi_rad": 0.85
+      },
+      "cozunurluk": [
+        1920,
+        1080
+      ],
+      "hedef_kimlikleri": [
+        "H10",
+        "H11"
+      ]
+    },
+    {
+      "dosya": "insanlar_2.jpg",
+      "baslik": "Enkaz çevresindeki insan hedefleri, yakın plan",
+      "sahne_kimligi": "S-TEST-0001",
+      "kamera": {
+        "konum_m": [
+          143.38,
+          -136.64,
+          2.93
+        ],
+        "bakis_noktasi_m": [
+          135.5,
+          -132.29,
+          1.0
+        ],
+        "yaw_derece": 151.1,
+        "pitch_derece": 12.07,
+        "yatay_gorus_acisi_rad": 0.85
+      },
+      "cozunurluk": [
+        1920,
+        1080
+      ],
+      "hedef_kimlikleri": [
+        "H01"
+      ]
+    },
+    {
+      "dosya": "enkaz.jpg",
+      "baslik": "Çökmüş yapı, moloz ve araçlar, yakın plan",
+      "sahne_kimligi": "S-TEST-0001",
+      "kamera": {
+        "konum_m": [
+          115.29,
+          -117.3,
+          11.27
+        ],
+        "bakis_noktasi_m": [
+          90.63,
+          -103.69,
+          2.5
+        ],
+        "yaw_derece": 151.1,
+        "pitch_derece": 17.29,
+        "yatay_gorus_acisi_rad": 0.85
+      },
+      "cozunurluk": [
+        1920,
+        1080
+      ],
+      "hedef_kimlikleri": [
+        "H16"
+      ]
+    },
+    {
+      "dosya": "enkaz_2.jpg",
+      "baslik": "Çökmüş yapı, moloz ve araçlar, yakın plan",
+      "sahne_kimligi": "S-TEST-0001",
+      "kamera": {
+        "konum_m": [
+          55.92,
+          -101.42,
+          14.65
+        ],
+        "bakis_noktasi_m": [
+          45.78,
+          -75.14,
+          2.5
+        ],
+        "yaw_derece": 111.1,
+        "pitch_derece": 23.33,
+        "yatay_gorus_acisi_rad": 0.85
+      },
+      "cozunurluk": [
+        1920,
+        1080
+      ],
+      "hedef_kimlikleri": [
+        "H17"
+      ]
+    }
+  ]
+}

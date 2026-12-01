@@ -1,0 +1,13 @@
+# Model ve veri dosyaları SHA-256 özet listesi (model ağırlıkları ve veri listeleri bu özet listesinde tutulur; depoda saklanmayan büyük dosyalar özetleriyle izlenir; GŞÖA FR-31). Biçim: sha256sum (özet, iki boşluk, depo köküne göre yol).
+# Üretim ve denetim: python3 model/egitim/egitim.py ozet-listesi .generated/egitim/b_plani_3 [--check]. Dosyalar depoya girmez (.generated/); bu liste depodadır.
+# Eğitim b_plani_3: seçilen epoch 42 (weights/epoch41.pt; ölçüt ap50_ortalama, eşitlikte erken epoch; epoch_secimi.json). Çıkarım ağırlığı INF_GPU_MODEL = .generated/models/b_plani_secilen.pt (seçilen ağırlığın kopyası, kaynağıyla aynı özet).
+# Veri kümesi .generated/veri/a4b: 16800 görüntü ve etiket dosyası sha256.txt ile, sha256.txt'nin özeti veri_kumesi.json ile zincirle kilitlidir (dosyalar tek tek burada yinelenmez).
+# Ön eğitimli başlangıç ağırlığı (TRAIN_MODEL) ve B planı CPU ağırlığı model/ozetler/agirlik-sha256.txt içindedir (burada yinelenmez).
+353ba970005cd704db3124415fc979113f0b522eee5fcb8fca7193ada231694b  .generated/models/b_plani_secilen.pt
+353ba970005cd704db3124415fc979113f0b522eee5fcb8fca7193ada231694b  .generated/egitim/b_plani_3/weights/epoch41.pt
+2a56979f7a6f27440ce915b90687014c7e29d6374b2f2f2906fcee5eabe150ab  .generated/egitim/b_plani_3/egitim_kaydi.json
+c36b4425923a18e6623b037c6def931789f07f669e5fb2a727d6ea9991887899  .generated/egitim/b_plani_3/epoch_secimi.json
+bac19729e239bda41d36e3a964eecead99343022f67d86cc8869a65e8ac3148b  .generated/egitim/b_plani_3/args.yaml
+72c93fdc7a1da7854e2afbe328c4f7efd6b121e605931a73b28fd55b70e801a1  .generated/egitim/veri/a4b.yaml
+1b708e05f3e6ec44caa5b6267292ad815fbc3228136656698a7a64f48474e067  .generated/veri/a4b/sha256.txt
+3408ffd2ce37281dd10d4a4eb140d6cb8f71a0904609e7a1d6990a91788ac411  .generated/veri/a4b/veri_kumesi.json

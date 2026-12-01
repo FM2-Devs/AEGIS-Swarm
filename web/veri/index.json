@@ -1,0 +1,72 @@
+{
+ "aciklama": "Sonuç tablolarının siteye uygun JSON hâli. Sayılar kaynaktaki değerlerle aynıdır (yuvarlama ya da yeniden hesap yok); kaynaktaki gösterim hassasiyeti korunur.",
+ "ureten": "web/veri_uret.py",
+ "kaynak_dosyalar": {
+  "rapor": "sonuclar/sonuc_raporu.md",
+  "ek_olcumler": "sonuclar/ek_olcumler.md",
+  "tablolar": "sonuclar/tablolar/{tespit,ag_ve_sure,istatistik,ek_olcumler}/*.md"
+ },
+ "dosyalar": {
+  "ozet.json": "Ana karşılaştırma tablosu: olcutler[] içinde kod (D, B, T, L_ortanca, L_p95, R), ad, birim, ucta, merkezi, fark (deger, gosterim, ga_alt, ga_ust, varsa esik), karar_metni.",
+  "sahne.json": "30 sahne; her sahnede ucta, merkezi ve iyilesme grupları.",
+  "kosu.json": "60 koşu (30 sahne x 2 mod); iyilesme_kosu ve eslestirme_kosu birleşimi.",
+  "ek_olcumler.json": "Ek ölçü tablolarının ham içeriği (tablolar altında tablo adıyla).",
+  "istatistik.json": "Bootstrap GA, karar, sansürlü koşu özeti, sahne ortalama özetleri, dışlananlar."
+ },
+ "gruplar": {
+  "ucta": "Uçta mod değeri",
+  "merkezi": "Merkezi mod değeri",
+  "iyilesme": "Sahne düzeyi fark: D, B, T için % iyileşme (100 x (merkez - uç) / merkez); L için saniye farkı (merkezi eksi uçta); R için yüzde puanı farkı (uçta eksi merkezi)."
+ },
+ "birimler": {
+  "d_mb": "MB",
+  "b_mbit_s": "Mbit/s",
+  "t_s": "s",
+  "l_ortanca_s": "s",
+  "l_p95_s": "s",
+  "r_yuzde": "% (görev düzeyinde hedef tespit oranı)",
+  "insan_r_yuzde": "%",
+  "enkaz_r_yuzde": "%",
+  "fp": "adet (yanlış pozitif)",
+  "precision": "oran (0-1)",
+  "tp": "adet",
+  "fn": "adet",
+  "n": "adet (hedef)",
+  "d_yuzde": "% iyileşme = 100 x (merkez - uç) / merkez",
+  "b_yuzde": "% iyileşme",
+  "t_yuzde": "% iyileşme",
+  "l_ortanca_fark_s": "s (merkezi eksi uçta)",
+  "l_p95_fark_s": "s (merkezi eksi uçta)",
+  "r_fark_puan": "yüzde puanı (uçta eksi merkezi)",
+  "insan_r_fark_puan": "yüzde puanı",
+  "enkaz_r_fark_puan": "yüzde puanı",
+  "kare_alinamadi": "adet",
+  "islem_hatasi": "adet",
+  "gec_geldi": "adet",
+  "sonuc_orani": "oran (0-1)",
+  "kare_alinamadi_orani": "oran (0-1)",
+  "rtf": "gerçek zaman faktörü",
+  "hazirlik_s": "s",
+  "konum_hatasi_ort_m": "m",
+  "konum_hatasi_ortanca_m": "m",
+  "konum_hatasi_en_buyuk_m": "m",
+  "complete_bayt": "bayt"
+ },
+ "modlar": {
+  "ucta": "Uçta (İHA üzerinde) işleme",
+  "merkezi": "Merkezi (yer istasyonunda) işleme"
+ },
+ "olcut_kodlari": {
+  "D": "toplam ağ veri yükü",
+  "B": "ortalama ağ trafik hızı",
+  "T": "toplam görev süresi",
+  "L_ortanca": "uçtan uca tepki süresi, ortanca",
+  "L_p95": "uçtan uca tepki süresi, 95. yüzdelik",
+  "R": "görev düzeyinde hedef tespit oranı"
+ },
+ "notlar": [
+  "Booleans: kaynaktaki evet/hayır değerleri true/false olarak yazıldı (tamamlandi, ciftte, kosullu).",
+  "Boş hücreler null olarak yazıldı.",
+  "Sahne ve koşu değerleri kaynak tablolardaki 2 ondalıkla verilir; ham koşu verisi depoda yer almaz."
+ ]
+}

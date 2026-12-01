@@ -1,0 +1,13 @@
+{
+  "sahne_kimligi": "S-TEST-0001",
+  "dosya": "ust.jpg",
+  "genislik_piksel": 1600,
+  "yukseklik_piksel": 1600,
+  "x_min": -180.0,
+  "x_max": 180.0,
+  "y_min": -180.0,
+  "y_max": 180.0,
+  "yon": "kuzey yukarı, x doğuya sağa",
+  "kamera_yuksekligi_m": 400.0,
+  "not": "Gazebo'dan alınmış sentetik tepeden görüntü; gerçek fotoğraf değildir."
+}

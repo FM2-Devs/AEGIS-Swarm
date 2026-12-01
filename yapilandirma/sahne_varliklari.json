@@ -1,0 +1,966 @@
+{
+  "surum": 1,
+  "tur": "sahne_varliklari",
+  "aciklama": "Sahne varlıkları listesi (lisans kuralı ve yollu yıkık şehir kararı): kaynak, sürüm sabit adres, lisans (yalnız CC0 ya da CC-BY; CC-BY'de atıf), boyut ve SHA-256. Dosyalar depoya girmez: `python3 dunya/uretim/varlik_kur.py kur` indirir, doğrular, kurar ve türevleri üretir; `python3 dunya/uretim/varlik_kur.py kontrol` ağsız doğrular. Görünüm varyantı eşlemesi (sahne dosyasındaki `gorunum_varyanti` → model) yalnız buradadır.",
+  "varliklar": [
+    {
+      "kimlik": "fuel_casual_female",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Casual female",
+      "surum": "4",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Casual%20female/4/Casual%20female.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Casual%20female/4",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Casual_female_v4.zip",
+      "boyut_bayt": 27264357,
+      "sha256": "e03944df8f010c7d6cf85fe61b2a9bf2899eed971e73fb76461f4705edeffe5d",
+      "klasor": "Casual_female"
+    },
+    {
+      "kimlik": "fuel_standing_person",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Standing person",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Standing%20person/3/Standing%20person.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Standing%20person/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Standing_person_v3.zip",
+      "boyut_bayt": 26080565,
+      "sha256": "385c4c518662f75b6c719849a4f47100bac7617058407c7d6db41bf802fc5c5e",
+      "klasor": "Standing_person"
+    },
+    {
+      "kimlik": "fuel_scrubs",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Scrubs",
+      "surum": "2",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Scrubs/2/Scrubs.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Scrubs/2",
+      "lisans": "CC-BY-4.0",
+      "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+      "atif": "\"Scrubs\" by Open Robotics, Gazebo Fuel, https://app.gazebosim.org/OpenRobotics/fuel/models/Scrubs/2, licensed under CC BY 4.0. Changes: scaled, rendered lying (rotated).",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Scrubs_v2.zip",
+      "boyut_bayt": 1028421,
+      "sha256": "1e4a5fbdfc8d02c688290d1c4e39430ec872bf3f976c5fc720cf6e98c740aea7",
+      "klasor": "Scrubs"
+    },
+    {
+      "kimlik": "fuel_rescue_randy",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Rescue Randy",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Rescue%20Randy/3/Rescue%20Randy.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Rescue%20Randy/3",
+      "lisans": "CC-BY-4.0",
+      "lisans_url": "https://creativecommons.org/licenses/by/4.0/",
+      "atif": "\"Rescue Randy\" by Open Robotics (Ian Chen, Cole Biesemeyer), Gazebo Fuel, https://app.gazebosim.org/OpenRobotics/fuel/models/Rescue%20Randy/3, licensed under CC BY 4.0. Changes: scaled, rendered lying (rotated); thermal plugin removed.",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Rescue_Randy_v3.zip",
+      "boyut_bayt": 10967168,
+      "sha256": "abf964e3c417318156ad8fe6d34bc815f6be0b0843cea4ce73fa76883d40f4d2",
+      "klasor": "Rescue_Randy"
+    },
+    {
+      "kimlik": "fuel_collapsed_house",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Collapsed House",
+      "surum": "4",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Collapsed%20House/4/Collapsed%20House.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Collapsed%20House/4",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Collapsed_House_v4.zip",
+      "boyut_bayt": 1308048,
+      "sha256": "d9fa35138a389e6fbd84be3a293320a0acf9b17f9f1a9e0b2f7a2a28acac9c42",
+      "klasor": "Collapsed_House"
+    },
+    {
+      "kimlik": "fuel_collapsed_police_station",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Collapsed police station",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Collapsed%20police%20station/3/Collapsed%20police%20station.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Collapsed%20police%20station/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Collapsed_police_station_v3.zip",
+      "boyut_bayt": 1613330,
+      "sha256": "c6337db2c204a7c4b81e531f57f1add6d860184467f50463e27216379f725ece",
+      "klasor": "Collapsed_police_station"
+    },
+    {
+      "kimlik": "fuel_house_1",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "House 1",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/House%201/3/House%201.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/House%201/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_House_1_v3.zip",
+      "boyut_bayt": 2215743,
+      "sha256": "7c3e233226d8b80587a1da62397ec15cad271d99b9a9a22d9bc05a4ff86474b7",
+      "klasor": "House_1"
+    },
+    {
+      "kimlik": "fuel_house_2",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "House 2",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/House%202/3/House%202.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/House%202/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_House_2_v3.zip",
+      "boyut_bayt": 1437468,
+      "sha256": "47f345d8817b55e669052a65a2aed1b494d3bafd0c1001a1ae9a15c849c75ba5",
+      "klasor": "House_2"
+    },
+    {
+      "kimlik": "fuel_house_3",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "House 3",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/House%203/3/House%203.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/House%203/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_House_3_v3.zip",
+      "boyut_bayt": 1092756,
+      "sha256": "2cf918e4ac19e35b355c99981c398994b8746e3084e2358e5229acbed29c8f5f",
+      "klasor": "House_3"
+    },
+    {
+      "kimlik": "fuel_post_office",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Post office",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Post%20office/3/Post%20office.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Post%20office/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Post_office_v3.zip",
+      "boyut_bayt": 536325,
+      "sha256": "9b3bc09b92804e20715d28d610959ffeb548d5c7a90e5c4c1dd2d526b7d7f7d2",
+      "klasor": "Post_office"
+    },
+    {
+      "kimlik": "fuel_fire_station",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Fire Station",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Fire%20Station/3/Fire%20Station.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Fire%20Station/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Fire_Station_v3.zip",
+      "boyut_bayt": 2690828,
+      "sha256": "aaa1943e990cdd393759823f1086cfbbfe05c8bf1758049f5ca70c0b18c9cf6d",
+      "klasor": "Fire_Station"
+    },
+    {
+      "kimlik": "fuel_police_station",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Police station",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Police%20station/3/Police%20station.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Police%20station/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Police_station_v3.zip",
+      "boyut_bayt": 1142160,
+      "sha256": "0d02a8ad084a208c0c839f04ea02637dd09376c1b14e34f9bce290aed03d8be8",
+      "klasor": "Police_station"
+    },
+    {
+      "kimlik": "fuel_hatchback",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Hatchback",
+      "surum": "3",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Hatchback/3/Hatchback.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Hatchback/3",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Hatchback_v3.zip",
+      "boyut_bayt": 1011216,
+      "sha256": "dcd34e68cf43863991768c3ddbdeb322d6ee8bddaa01aa7da8267bbacfdb60ed",
+      "klasor": "Hatchback"
+    },
+    {
+      "kimlik": "fuel_hatchback_red",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Hatchback red",
+      "surum": "4",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Hatchback%20red/4/Hatchback%20red.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Hatchback%20red/4",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Hatchback_red_v4.zip",
+      "boyut_bayt": 671020,
+      "sha256": "a99e5e16fabdd15e0fb962ff5294493f45f7a29df8615128cecc082f9fc910cd",
+      "klasor": "Hatchback_red"
+    },
+    {
+      "kimlik": "fuel_hatchback_blue",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Hatchback blue",
+      "surum": "5",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Hatchback%20blue/5/Hatchback%20blue.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Hatchback%20blue/5",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Hatchback_blue_v5.zip",
+      "boyut_bayt": 686301,
+      "sha256": "1659265c26d026ae5dbb7edf9106acf2a479073ba213da04ca5699fb39b34892",
+      "klasor": "Hatchback_blue"
+    },
+    {
+      "kimlik": "fuel_suv",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "SUV",
+      "surum": "4",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/SUV/4/SUV.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/SUV/4",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_SUV_v4.zip",
+      "boyut_bayt": 1895140,
+      "sha256": "729c066a1a2c1ba75a4453050a3c5022f02ccdfa75a4d4db4bab56104e3a1d54",
+      "klasor": "SUV"
+    },
+    {
+      "kimlik": "fuel_pickup",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Pickup",
+      "surum": "4",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Pickup/4/Pickup.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Pickup/4",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Pickup_v4.zip",
+      "boyut_bayt": 435284,
+      "sha256": "fa4d6702828deaef54e50717ddc341e0b9b487eaaea9a0605c91419c1744ab9e",
+      "klasor": "Pickup"
+    },
+    {
+      "kimlik": "fuel_jersey_barrier",
+      "tur": "model",
+      "kaynak": "Gazebo Fuel, OpenRobotics",
+      "ad": "Jersey Barrier",
+      "surum": "6",
+      "url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Jersey%20Barrier/6/Jersey%20Barrier.zip",
+      "sayfa": "https://app.gazebosim.org/OpenRobotics/fuel/models/Jersey%20Barrier/6",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "fuel_OpenRobotics_Jersey_Barrier_v6.zip",
+      "boyut_bayt": 166551,
+      "sha256": "8b813dbb19a9c5c24f426d03e389f83d9c37fa5eaf0380e3539929275b8fb0ea",
+      "klasor": "Jersey_Barrier"
+    },
+    {
+      "kimlik": "acg_Road007",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Road007",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Road007_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Road007",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Road007_1K-JPG.zip",
+      "boyut_bayt": 6520659,
+      "sha256": "0a81951ed6a3fc55e8856d6f6842b36764b7330d4e196389f6f2725efa6f0031",
+      "klasor": "Road007"
+    },
+    {
+      "kimlik": "acg_Road012A",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Road012A",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Road012A_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Road012A",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Road012A_1K-JPG.zip",
+      "boyut_bayt": 8289146,
+      "sha256": "4b5a23613ad8aec610972cae9ae553fc3892464f76b727f71d06e2be679e9811",
+      "klasor": "Road012A"
+    },
+    {
+      "kimlik": "acg_Asphalt031",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Asphalt031",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Asphalt031_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Asphalt031",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Asphalt031_1K-JPG.zip",
+      "boyut_bayt": 8699189,
+      "sha256": "f98114b8fb083fc65925c3b4568b131e37c9a23357d432a16e59676dbc69f964",
+      "klasor": "Asphalt031"
+    },
+    {
+      "kimlik": "acg_Concrete034",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Concrete034",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Concrete034_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Concrete034",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Concrete034_1K-JPG.zip",
+      "boyut_bayt": 3657575,
+      "sha256": "5839d284d94ffb8d2a56df742ec522b13dd311c52dbd42b8fd33f0409ceedb81",
+      "klasor": "Concrete034"
+    },
+    {
+      "kimlik": "acg_Ground037",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Ground037",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Ground037_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Ground037",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Ground037_1K-JPG.zip",
+      "boyut_bayt": 10574958,
+      "sha256": "4e69db2b7251b1736fa70fe6fe4ab80d64bd220117dd5dd4c7caaead51c2574e",
+      "klasor": "Ground037"
+    },
+    {
+      "kimlik": "acg_Ground103",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Ground103",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Ground103_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Ground103",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Ground103_1K-JPG.zip",
+      "boyut_bayt": 9596711,
+      "sha256": "735471be048f8c41120c3777a22b1f417bf511897c06f6f473edf0a05254362d",
+      "klasor": "Ground103"
+    },
+    {
+      "kimlik": "acg_Gravel040",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Gravel040",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Gravel040_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Gravel040",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Gravel040_1K-JPG.zip",
+      "boyut_bayt": 10118072,
+      "sha256": "021c19ca1b6c0eefe3b6b55d33eb3af2d4d74ccb91255762ad3feb528a906c74",
+      "klasor": "Gravel040"
+    },
+    {
+      "kimlik": "acg_Bricks105",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Bricks105",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Bricks105_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Bricks105",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Bricks105_1K-JPG.zip",
+      "boyut_bayt": 4840980,
+      "sha256": "d81326d3193b279c226d24eb0dd311fa0126ff208f9e7248adfb9f8dc94be0db",
+      "klasor": "Bricks105"
+    },
+    {
+      "kimlik": "acg_Rocks011",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Rocks011",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Rocks011_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Rocks011",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Rocks011_1K-JPG.zip",
+      "boyut_bayt": 8373101,
+      "sha256": "e8d35e3aff91b6956acb56fc0f2d954ad06e17ac03123aea74eeba3dafad14e9",
+      "klasor": "Rocks011"
+    },
+    {
+      "kimlik": "acg_Planks037A",
+      "tur": "doku",
+      "kaynak": "ambientCG",
+      "ad": "Planks037A",
+      "surum": "1K-JPG",
+      "url": "https://ambientcg.com/get?file=Planks037A_1K-JPG.zip",
+      "sayfa": "https://ambientcg.com/view?id=Planks037A",
+      "lisans": "CC0-1.0",
+      "lisans_url": "https://docs.ambientcg.com/license/",
+      "atif": "",
+      "indirme_tarihi": "2026-11-20",
+      "dosya": "Planks037A_1K-JPG.zip",
+      "boyut_bayt": 5823702,
+      "sha256": "df255df16475bad251f194eb173017c46d5354d572348d435808717c478cf144",
+      "klasor": "Planks037A"
+    }
+  ],
+  "modeller": {
+    "insan_casual_female": {
+      "rol": "insan",
+      "varlik": "fuel_casual_female",
+      "olcek": 1.2,
+      "yatik": true,
+      "on_yaw_derece": 0,
+      "geometri": {
+        "taban_m": [
+          0.732,
+          2.007
+        ],
+        "yukseklik_m": 0.662,
+        "ofset_m": [
+          -0.0206,
+          -1.0027,
+          0.1808
+        ]
+      }
+    },
+    "insan_standing_person": {
+      "rol": "insan",
+      "varlik": "fuel_standing_person",
+      "olcek": 1.2,
+      "yatik": true,
+      "on_yaw_derece": 0,
+      "geometri": {
+        "taban_m": [
+          0.653,
+          2.302
+        ],
+        "yukseklik_m": 0.388,
+        "ofset_m": [
+          0.0064,
+          -1.1607,
+          0.0853
+        ]
+      }
+    },
+    "insan_scrubs": {
+      "rol": "insan",
+      "varlik": "fuel_scrubs",
+      "olcek": 1.2,
+      "yatik": true,
+      "on_yaw_derece": -90,
+      "geometri": {
+        "taban_m": [
+          0.669,
+          1.933
+        ],
+        "yukseklik_m": 0.385,
+        "ofset_m": [
+          -0.0215,
+          -0.9647,
+          0.1553
+        ]
+      }
+    },
+    "insan_rescue_randy": {
+      "rol": "insan",
+      "varlik": "fuel_rescue_randy",
+      "olcek": 1.2,
+      "yatik": true,
+      "on_yaw_derece": 0,
+      "geometri": {
+        "taban_m": [
+          1.636,
+          2.185
+        ],
+        "yukseklik_m": 0.429,
+        "ofset_m": [
+          -0.0,
+          -1.0927,
+          0.2145
+        ]
+      }
+    },
+    "insan_casual_female_test": {
+      "rol": "insan",
+      "varlik": "fuel_casual_female",
+      "olcek": 1.2,
+      "yatik": true,
+      "on_yaw_derece": 0,
+      "doku_turevi": "casual_female_test",
+      "geometri": {
+        "taban_m": [
+          0.732,
+          2.007
+        ],
+        "yukseklik_m": 0.662,
+        "ofset_m": [
+          -0.0206,
+          -1.0027,
+          0.1808
+        ]
+      }
+    },
+    "enkaz_collapsed_house": {
+      "rol": "enkaz",
+      "varlik": "fuel_collapsed_house",
+      "olcek": 0.55,
+      "geometri": {
+        "taban_m": [
+          8.894,
+          7.112
+        ],
+        "yukseklik_m": 3.191,
+        "ofset_m": [
+          -0.0,
+          -0.0,
+          0.0001
+        ]
+      }
+    },
+    "enkaz_collapsed_police_station": {
+      "rol": "enkaz",
+      "varlik": "fuel_collapsed_police_station",
+      "olcek": 0.4,
+      "geometri": {
+        "taban_m": [
+          7.837,
+          8.86
+        ],
+        "yukseklik_m": 3.555,
+        "ofset_m": [
+          -0.0,
+          -0.0,
+          0.1221
+        ]
+      },
+      "ag_dokulari": true
+    },
+    "enkaz_collapsed_house_isli": {
+      "rol": "enkaz",
+      "varlik": "fuel_collapsed_house",
+      "olcek": 0.55,
+      "doku_turevi": "collapsed_house_isli",
+      "geometri": {
+        "taban_m": [
+          8.894,
+          7.112
+        ],
+        "yukseklik_m": 3.191,
+        "ofset_m": [
+          -0.0,
+          -0.0,
+          0.0001
+        ]
+      }
+    },
+    "enkaz_collapsed_house_test": {
+      "rol": "enkaz",
+      "varlik": "fuel_collapsed_house",
+      "olcek": 0.55,
+      "doku_turevi": "collapsed_house_test",
+      "geometri": {
+        "taban_m": [
+          8.894,
+          7.112
+        ],
+        "yukseklik_m": 3.191,
+        "ofset_m": [
+          -0.0,
+          -0.0,
+          0.0001
+        ]
+      }
+    },
+    "bina_house_1": {
+      "rol": "bina",
+      "varlik": "fuel_house_1",
+      "olcek": 0.67,
+      "pbr_albedo": "materials/textures/House_1_Diffuse.png",
+      "geometri": {
+        "taban_m": [
+          11.048,
+          8.664
+        ],
+        "yukseklik_m": 5.15,
+        "ofset_m": [
+          0.266,
+          0.2511,
+          0.0001
+        ]
+      }
+    },
+    "bina_house_2": {
+      "rol": "bina",
+      "varlik": "fuel_house_2",
+      "olcek": 0.67,
+      "pbr_albedo": "materials/textures/House_2_Diffuse.png",
+      "geometri": {
+        "taban_m": [
+          8.516,
+          6.548
+        ],
+        "yukseklik_m": 4.842,
+        "ofset_m": [
+          -0.8086,
+          -0.5199,
+          0.0244
+        ]
+      }
+    },
+    "bina_house_3": {
+      "rol": "bina",
+      "varlik": "fuel_house_3",
+      "olcek": 0.67,
+      "pbr_albedo": "materials/textures/House_3_Diffuse.png",
+      "geometri": {
+        "taban_m": [
+          8.827,
+          5.833
+        ],
+        "yukseklik_m": 6.145,
+        "ofset_m": [
+          0.3282,
+          0.0112,
+          0.0
+        ]
+      }
+    },
+    "bina_post_office": {
+      "rol": "bina",
+      "varlik": "fuel_post_office",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          10.407,
+          7.308
+        ],
+        "yukseklik_m": 3.928,
+        "ofset_m": [
+          -0.0,
+          -1.4708,
+          0.0
+        ]
+      },
+      "ag_dokulari": true
+    },
+    "buyuk_fire_station": {
+      "rol": "buyuk_bina",
+      "varlik": "fuel_fire_station",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          21.471,
+          11.859
+        ],
+        "yukseklik_m": 11.36,
+        "ofset_m": [
+          0.0,
+          -0.1881,
+          0.0004
+        ]
+      },
+      "ag_dokulari": true
+    },
+    "buyuk_police_station": {
+      "rol": "buyuk_bina",
+      "varlik": "fuel_police_station",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          13.693,
+          19.585
+        ],
+        "yukseklik_m": 8.58,
+        "ofset_m": [
+          -0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "ag_dokulari": true
+    },
+    "arac_hatchback": {
+      "rol": "arac",
+      "varlik": "fuel_hatchback",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          4.001,
+          2.14
+        ],
+        "yukseklik_m": 1.568,
+        "ofset_m": [
+          -0.3436,
+          0.0,
+          0.0113
+        ]
+      },
+      "ag_dokulari": true
+    },
+    "arac_hatchback_red": {
+      "rol": "arac",
+      "varlik": "fuel_hatchback_red",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          4.001,
+          2.14
+        ],
+        "yukseklik_m": 1.568,
+        "ofset_m": [
+          -0.3436,
+          0.0,
+          0.0113
+        ]
+      },
+      "ag_dokulari": true,
+      "ek_dokular": {
+        "fuel_hatchback": [
+          "materials/textures/wheels3.png"
+        ]
+      }
+    },
+    "arac_hatchback_blue": {
+      "rol": "arac",
+      "varlik": "fuel_hatchback_blue",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          4.001,
+          2.14
+        ],
+        "yukseklik_m": 1.568,
+        "ofset_m": [
+          -0.3436,
+          0.0,
+          0.0113
+        ]
+      },
+      "ag_dokulari": true,
+      "ek_dokular": {
+        "fuel_hatchback": [
+          "materials/textures/wheels3.png"
+        ]
+      }
+    },
+    "arac_suv": {
+      "rol": "arac",
+      "varlik": "fuel_suv",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          5.02,
+          2.604
+        ],
+        "yukseklik_m": 2.157,
+        "ofset_m": [
+          -0.0667,
+          -0.0339,
+          0.0084
+        ]
+      }
+    },
+    "arac_pickup": {
+      "rol": "arac",
+      "varlik": "fuel_pickup",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          5.665,
+          2.473
+        ],
+        "yukseklik_m": 1.866,
+        "ofset_m": [
+          0.1201,
+          -0.0,
+          0.0073
+        ]
+      }
+    },
+    "bariyer_jersey_barrier": {
+      "rol": "bariyer",
+      "varlik": "fuel_jersey_barrier",
+      "olcek": 1.0,
+      "geometri": {
+        "taban_m": [
+          4.066,
+          0.813
+        ],
+        "yukseklik_m": 1.143,
+        "ofset_m": [
+          -0.0,
+          -0.0,
+          -0.0
+        ]
+      }
+    }
+  },
+  "doku_turevleri": {
+    "casual_female_test": {
+      "varlik": "fuel_casual_female",
+      "aciklama": "Yalnız test bölümü insan varyantı: giysi dokularının tonu kaydırılır (yüz, saç, ten değişmez).",
+      "dosyalar": [
+        "materials/textures/female_casualsuit01_diffuse.png",
+        "materials/textures/female_casualsuit02_diffuse.png"
+      ],
+      "islem": {
+        "ton_kaydir_derece": 150,
+        "doygunluk_carpan": 1.3,
+        "parlaklik_carpan": 1.0
+      },
+      "sha256": {
+        "materials/textures/female_casualsuit01_diffuse_casual_female_test.png": "6d375591440e98ffa8bf308ba1e45d319780eb96188df29baef910ea89b0175e",
+        "materials/textures/female_casualsuit02_diffuse_casual_female_test.png": "228611de51979d9134b9297840b45d886af3d3d37d4c4ab9c2d492a0c74b4bae"
+      }
+    },
+    "collapsed_house_isli": {
+      "varlik": "fuel_collapsed_house",
+      "aciklama": "Eğitimde de kullanılan enkaz varyantı: isli/koyu (doygunluk ve parlaklık düşük).",
+      "dosyalar": [
+        "materials/textures/collapsed_house_diffuse.jpg"
+      ],
+      "islem": {
+        "ton_kaydir_derece": 0,
+        "doygunluk_carpan": 0.45,
+        "parlaklik_carpan": 0.7
+      },
+      "sha256": {
+        "materials/textures/collapsed_house_diffuse_collapsed_house_isli.jpg": "752e469b0f21f9e55a791fc2dabc4852d004ad4660e4c36898d9bcf03223157f"
+      }
+    },
+    "collapsed_house_test": {
+      "varlik": "fuel_collapsed_house",
+      "aciklama": "Yalnız test bölümü enkaz varyantı: kırmızımsı tuğla tonuna kaydırılmış ve doygunluğu artırılmış doku.",
+      "dosyalar": [
+        "materials/textures/collapsed_house_diffuse.jpg"
+      ],
+      "islem": {
+        "ton_kaydir_derece": -25,
+        "doygunluk_carpan": 1.8,
+        "parlaklik_carpan": 1.05
+      },
+      "sha256": {
+        "materials/textures/collapsed_house_diffuse_collapsed_house_test.jpg": "c8d5b1471e4335d8eac4ca639a8f22ae532bb1dd9c51bf5718b1fe61f2ba6ec1"
+      }
+    }
+  },
+  "varyantlar": {
+    "insan_a": "insan_casual_female",
+    "insan_b": "insan_standing_person",
+    "insan_c": "insan_scrubs",
+    "insan_d": "insan_rescue_randy",
+    "insan_test": "insan_casual_female_test",
+    "enkaz_a": "enkaz_collapsed_house",
+    "enkaz_b": "enkaz_collapsed_police_station",
+    "enkaz_c": "enkaz_collapsed_house_isli",
+    "enkaz_test": "enkaz_collapsed_house_test"
+  },
+  "zemin_varyantlari": {
+    "zemin_a": {
+      "ana": "Ground037",
+      "ara": "Ground103",
+      "toprak_oran": 0.1
+    },
+    "zemin_b": {
+      "ana": "Ground037",
+      "ara": "Ground103",
+      "toprak_oran": 0.2
+    },
+    "zemin_c": {
+      "ana": "Ground037",
+      "ara": "Ground103",
+      "toprak_oran": 0.3
+    }
+  },
+  "dokular": {
+    "yol_ana": "Road007",
+    "yol_ara": "Road012A",
+    "kavsak": "Asphalt031",
+    "kaldirim": "Concrete034",
+    "moloz": [
+      "Concrete034",
+      "Bricks105",
+      "Rocks011"
+    ],
+    "kiris": "Planks037A",
+    "leke": "Gravel040",
+    "kavsak_parlaklik": 0.55
+  }
+}
