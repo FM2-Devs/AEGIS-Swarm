@@ -256,7 +256,7 @@
   function sayiAyir(g) {
     var m = /^(%?)(-?[\d.]+(?:,\d+)?)(.*)$/.exec(g);
     if (!m) { return { onek: '', sayi: g, sonek: '', hedef: NaN, ond: 0 }; }
-    var s = m[2].replace(',', '.');
+    var s = m[2].replace(/\./g, '').replace(',', '.');
     var ond = (m[2].split(',')[1] || '').length;
     return { onek: m[1], sayi: m[2], sonek: m[3].replace(/^\s+/, ''), hedef: parseFloat(s), ond: ond };
   }
