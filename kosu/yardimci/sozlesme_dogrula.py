@@ -2619,6 +2619,17 @@ def dogrula_etiket_kontrol(c, d):
 EGITIM_KIPLER = ("pilot", "tam")
 EGITIM_DURUMLAR = ("tamamlandi", "hata")
 AGIRLIK_RE = re.compile(r"^weights/epoch(\d+)\.pt$")
+# Eğitim çıktıları veri kümesi yeniden adlandırılmadan önce üretildi: egitim_kaydi.json eski yolları taşır, değiştirilemez ve
+# özeti kilitlidir. Yalnız bu iki tarihsel yol yeni adlı karşılığına çevrilir; başka her yol olduğu gibi denetlenir.
+EGITIM_VERI_TARIHSEL_YOLLAR = {
+    ".generated/veri/a4b": ".generated/veri/egitim_veri",
+    ".generated/egitim/veri/a4b.yaml": ".generated/egitim/veri/egitim_veri.yaml",
+}
+
+
+def egitim_veri_guncel_yol(yol):
+    """Eğitim kaydındaki veri yolunun güncel adını verir. Yalnız EGITIM_VERI_TARIHSEL_YOLLAR içindeki iki değer çevrilir."""
+    return EGITIM_VERI_TARIHSEL_YOLLAR.get(yol, yol) if isinstance(yol, str) else yol
 
 
 def _sha_mi(v):
@@ -2684,7 +2695,7 @@ def dogrula_egitim_kaydi(c, d):
         h.ekle("model_sha256", "64 haneli küçük harf onaltılık SHA-256 olmalı")
     vk = d.get("veri_kumesi")
     if alan_denetle(h, "veri_kumesi", vk, ["yol", "sha256_listesi_sha256", "egitim", "dogrulama"]):
-        if vk.get("yol") != c.h.get("EGITIM_VERI_KUMESI"):
+        if egitim_veri_guncel_yol(vk.get("yol")) != c.h.get("EGITIM_VERI_KUMESI"):
             h.ekle("veri_kumesi.yol", f"EGITIM_VERI_KUMESI ({c.h.get('EGITIM_VERI_KUMESI')!r}) olmalı")
         if not _sha_mi(vk.get("sha256_listesi_sha256")):
             h.ekle("veri_kumesi.sha256_listesi_sha256", "64 haneli küçük harf onaltılık SHA-256 olmalı")

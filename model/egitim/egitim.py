@@ -667,14 +667,17 @@ def ozet_listesi_metni(klasor, a, c, zincir=True):
         raise ValueError(f"{SECIM_ADI} sözleşmeden geçmiyor ({len(hatalar)} hata; ilki: {hatalar[0]})")
     kayit, _ = _kayit_oku(klasor)
     s = d["secilen"]
-    kume = mutlak(kayit["veri_kumesi"]["yol"])
+    # Kayıt, veri kümesi yeniden adlandırılmadan önce yazıldı; listeye kümenin ve veri yaml'ının yeni adlı yolu yazılır.
+    kume_yol = SD.egitim_veri_guncel_yol(kayit["veri_kumesi"]["yol"])
+    kume = mutlak(kume_yol)
+    veri_yaml = mutlak(SD.egitim_veri_guncel_yol(kayit["veri_yaml"]["yol"]))
     liste_sha = kayit["veri_kumesi"]["sha256_listesi_sha256"]
     with open(os.path.join(kume, "veri_kumesi.json"), encoding="utf-8") as f:
         if json.load(f).get("sha256_listesi_sha256") != liste_sha:
             raise ValueError("veri_kumesi.json'daki sha256_listesi_sha256 eğitim kaydındakiyle aynı değil")
     beklenen = {mutlak(a["inf_gpu_model"]): s["agirlik_sha256"], os.path.join(klasor, s["agirlik"]): s["agirlik_sha256"],
                 os.path.join(klasor, "egitim_kaydi.json"): d["egitim_kaydi_sha256"], os.path.join(klasor, SECIM_ADI): None,
-                os.path.join(klasor, kayit["args_yaml"]["yol"]): kayit["args_yaml"]["sha256"], mutlak(kayit["veri_yaml"]["yol"]): kayit["veri_yaml"]["sha256"],
+                os.path.join(klasor, kayit["args_yaml"]["yol"]): kayit["args_yaml"]["sha256"], veri_yaml: kayit["veri_yaml"]["sha256"],
                 os.path.join(kume, "sha256.txt"): liste_sha, os.path.join(kume, "veri_kumesi.json"): None}
     satirlar = []
     for yol, bek in beklenen.items():
@@ -694,7 +697,7 @@ def ozet_listesi_metni(klasor, a, c, zincir=True):
         f"# Üretim ve denetim: python3 model/egitim/egitim.py ozet-listesi {goreli(klasor)} [--check]. Dosyalar depoya girmez (.generated/); bu liste depodadır.",
         f"# Eğitim {d['ad']}: seçilen epoch {s['epoch']} ({s['agirlik']}; ölçüt {d['olcut']}, eşitlikte erken epoch; {SECIM_ADI}). "
         f"Çıkarım ağırlığı INF_GPU_MODEL = {a['inf_gpu_model']} (seçilen ağırlığın kopyası, kaynağıyla aynı özet).",
-        f"# Veri kümesi {kayit['veri_kumesi']['yol']}: {n_dosya} görüntü ve etiket dosyası sha256.txt ile, sha256.txt'nin özeti veri_kumesi.json ile zincirle "
+        f"# Veri kümesi {kume_yol}: {n_dosya} görüntü ve etiket dosyası sha256.txt ile, sha256.txt'nin özeti veri_kumesi.json ile zincirle "
         "kilitlidir (dosyalar tek tek burada yinelenmez).",
         "# Ön eğitimli başlangıç ağırlığı (TRAIN_MODEL) ve B planı CPU ağırlığı model/ozetler/agirlik-sha256.txt içindedir (burada yinelenmez).",
     ]

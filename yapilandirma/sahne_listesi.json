@@ -3,7 +3,7 @@
  "tur": "sahne_listesi",
  "alan": {"cerceve": "yerel_ENU", "merkez_m": [0.0, 0.0], "genislik_m": 300.0, "yukseklik_m": 300.0},
  "uretici_sha256": "6be77f59cfef181b486c67ac7a0f10f90049e671b4455e5794599a3b44304e73",
- "dogrulayici_sha256": "41e0e424f40bd0205ae70f3582df8c5753d886890da33b665064da4eeffa0a37",
+ "dogrulayici_sha256": "abddc0e684482fed74aaeabf4f04f6b0a737e1104bd8e01dc262135a39ac6150",
  "yapilandirma_sha256": "f1a9084dca33bdc1ac6b74a53fabd664f42488b5c5b1ce7e2e0b15369b1ea92b",
  "varlik_listesi_sha256": "8de500c3f2c12eb75a071793178489015ecca208cc8f9d0f96a3ab374ca653f3",
  "sahneler": [
