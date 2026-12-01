@@ -214,13 +214,13 @@ def denetle(k, mod=None):
     türlerinin hepsi kayıtta."""
     s = []
     sur = k.get("surecler") or []
-    s.append((bool(k.get("tam")) and not k.get("eksik") and bool(sur), "C7_kayit_tam",
+    s.append((bool(k.get("tam")) and not k.get("eksik") and bool(sur), "cpu_kayit_tam",
               f"koşu ortasında {len(sur)} süreç okundu ({(k.get('alinma') or {}).get('duvar_iso')}); eksik {k.get('eksik') or 'yok'}"
               if sur else "kayıtta gerçek değer yok (yalnız plan)"))
     if mod is not None:
-        s.append((k.get("mimari_modu") == mod, "C7_mod", f"kayıt modu {k.get('mimari_modu')} (koşu {mod})"))
+        s.append((k.get("mimari_modu") == mod, "cpu_mod", f"kayıt modu {k.get('mimari_modu')} (koşu {mod})"))
     plan = k.get("plan")
-    s.append((k.get("sabitleme") is True and plan is not None, "C7_sabitleme_acik", "ISCI_CPU_SABITLE=1, plan kayıtta" if plan else "sabitleme kapalı ya da plan yok"))
+    s.append((k.get("sabitleme") is True and plan is not None, "cpu_sabitleme_acik", "ISCI_CPU_SABITLE=1, plan kayıtta" if plan else "sabitleme kapalı ya da plan yok"))
     if plan is None:
         return s
     topo = k.get("topoloji") or {}
@@ -228,18 +228,18 @@ def denetle(k, mod=None):
     adet = k.get("mantiksal_cpu")
     try:
         yeni = plan_kur({"ISCI_CPU_SABITLE": "1", "ISCI_MANTIKSAL_CPU": str(adet)}, int(k.get("arac_sayisi") or 0), kumeler, topo.get("izinli") or [], k.get("arac_kimlikleri"))
-        s.append((yeni == plan, "C7_plan_yeniden_hesap", f"topolojiden (cpu_plani) yeniden hesaplanan plan kayıttakiyle {'aynı' if yeni == plan else 'FARKLI: ' + json.dumps(yeni)}"))
+        s.append((yeni == plan, "cpu_plan_yeniden_hesap", f"topolojiden (cpu_plani) yeniden hesaplanan plan kayıttakiyle {'aynı' if yeni == plan else 'FARKLI: ' + json.dumps(yeni)}"))
     except (Y.CpuPlaniHatasi, ValueError, TypeError, IndexError) as e:
-        s.append((False, "C7_plan_yeniden_hesap", f"topolojiden plan kurulamıyor (kümeler yetersiz): {e}"))
+        s.append((False, "cpu_plan_yeniden_hesap", f"topolojiden plan kurulamıyor (kümeler yetersiz): {e}"))
     isci_plan = {i["arac_sirasi"]: i["cpu"] for i in plan.get("isciler", [])}
     kotu = [(a, c) for a, c in isci_plan.items() if len(c) != adet or not any(set(c) <= set(x) for x in kumeler)]
-    s.append((bool(isci_plan) and not kotu, "C7_isci_ayni_cekirdek",
+    s.append((bool(isci_plan) and not kotu, "cpu_isci_ayni_cekirdek",
               f"işçi kümeleri {isci_plan}: her biri {adet} mantıksal CPU ve tek fiziksel çekirdeğin kardeşleri" + (f"; UYMAYAN {kotu}" if kotu else "")))
     cak = [(a, b) for a in isci_plan for b in isci_plan if a < b and set(isci_plan[a]) & set(isci_plan[b])]
-    s.append((not cak, "C7_isci_ayrik", f"işçi kümeleri ikişer ikişer ayrık" + (f"; ÇAKIŞAN {cak}" if cak else "")))
+    s.append((not cak, "cpu_isci_ayrik", f"işçi kümeleri ikişer ikişer ayrık" + (f"; ÇAKIŞAN {cak}" if cak else "")))
     tum_isci = set().union(*map(set, isci_plan.values())) if isci_plan else set()
     diger = plan.get("diger") or []
-    s.append((bool(diger) and not (set(diger) & tum_isci), "C7_diger_kume_ayrik", f"diğer süreç kümesi {Y.cpu_listesi_yaz(diger)} ({len(diger)} CPU) işçi CPU'larıyla kesişmiyor"))
+    s.append((bool(diger) and not (set(diger) & tum_isci), "cpu_diger_kume_ayrik", f"diğer süreç kümesi {Y.cpu_listesi_yaz(diger)} ({len(diger)} CPU) işçi CPU'larıyla kesişmiyor"))
     # Gerçek değerler: işçiler.
     isciler = [x for x in sur if x["tur"] == "isci"]
     sira = sorted(x["arac_sirasi"] for x in isciler if x.get("arac_sirasi") is not None)
@@ -247,24 +247,24 @@ def denetle(k, mod=None):
              if x["cpu"] != isci_plan.get(x["arac_sirasi"]) or any(t != isci_plan.get(x["arac_sirasi"]) for t in x["is_parcacigi_cpu"])]
     kim = {i["arac_sirasi"]: i.get("arac_kimligi") for i in plan.get("isciler", [])}
     kim_bozuk = [x["arac_sirasi"] for x in isciler if x.get("arac_kimligi") != kim.get(x["arac_sirasi"])]
-    s.append((sira == sorted(isci_plan) and not bozuk and not kim_bozuk, "C7_isci_gercek_plan",
+    s.append((sira == sorted(isci_plan) and not bozuk and not kim_bozuk, "cpu_isci_gercek_plan",
               f"çalışan işçiler (araç sırası:kimlik:pid:CPU) {[(x['arac_sirasi'], x['arac_kimligi'], x['pid'], Y.cpu_listesi_yaz(x['cpu'])) for x in isciler]}; "
               f"iş parçacıkları {sum(x['is_parcacigi_sayisi'] for x in isciler)}" + (f"; PLANDAN FARKLI {bozuk}" if bozuk else "") + (f"; kimlik uyuşmuyor {kim_bozuk}" if kim_bozuk else "")
               + ("" if sira == sorted(isci_plan) else f"; beklenen sıralar {sorted(isci_plan)}, bulunan {sira}")))
     # Gerçek değerler: diğer süreçler.
     digerler = [x for x in sur if x["tur"] == "diger"]
     deg = [(x["grup"], x["ad"], x["pid"], x["cpu"]) for x in digerler if set(x["cpu"]) & tum_isci or any(set(t) & tum_isci for t in x["is_parcacigi_cpu"])]
-    s.append((bool(digerler) and not deg, "C7_diger_isci_cpu_yok", f"{len(digerler)} diğer süreç ({sum(x['is_parcacigi_sayisi'] for x in digerler)} iş parçacığı): hiçbiri işçi CPU'larına ({Y.cpu_listesi_yaz(tum_isci)}) dokunmuyor"
+    s.append((bool(digerler) and not deg, "cpu_diger_isci_cpu_yok", f"{len(digerler)} diğer süreç ({sum(x['is_parcacigi_sayisi'] for x in digerler)} iş parçacığı): hiçbiri işçi CPU'larına ({Y.cpu_listesi_yaz(tum_isci)}) dokunmuyor"
               + (f"; DOKUNAN {deg[:6]}" if deg else "")))
     farkli = [(x["grup"], x["ad"], x["pid"], Y.cpu_listesi_yaz(x["cpu"])) for x in digerler if x["cpu"] != diger or any(t != diger for t in x["is_parcacigi_cpu"])]
-    s.append((bool(digerler) and not farkli, "C7_diger_gercek_plan", "her diğer süreç ve iş parçacığı diğer kümeye bağlı (sched_getaffinity = plan)" + (f"; FARKLI {farkli[:6]}" if farkli else "")))
+    s.append((bool(digerler) and not farkli, "cpu_diger_gercek_plan", "her diğer süreç ve iş parçacığı diğer kümeye bağlı (sched_getaffinity = plan)" + (f"; FARKLI {farkli[:6]}" if farkli else "")))
     # Süreç türleri.
     gruplar = k.get("gruplar") or []
     yok = [g for g in gruplar if not any(x["grup"] == g for x in sur)]
     n_arac_grup = sum(1 for g in gruplar if g.startswith("arac_"))
     n_mav = sum(1 for x in sur if x["ad"] == "mavsdk_server")
     turler = sorted({x["grup"].rstrip("0123456789").rstrip("_") for x in sur})
-    s.append((bool(gruplar) and not yok and n_mav == n_arac_grup, "C7_surec_turleri",
+    s.append((bool(gruplar) and not yok and n_mav == n_arac_grup, "cpu_surec_turleri",
               f"kayıttaki süreç grupları {gruplar} hepsi okundu (türler {turler}); mavsdk_server {n_mav} (araç süreci {n_arac_grup})" + (f"; OKUNMAYAN {yok}" if yok else "")))
     return s
 
@@ -284,12 +284,12 @@ def karsilastir(k1, k2):
     olmalı. [(geçti, ad, ayrıntı)] döndürür."""
     s = []
     a, b = isci_eslemesi(k1), isci_eslemesi(k2)
-    s.append((a == b and a != "null", "C7_iki_mod_isci_eslemesi", f"{k1.get('mimari_modu')} {k1.get('kosu_kimligi')} ↔ {k2.get('mimari_modu')} {k2.get('kosu_kimligi')}: plan.isciler "
+    s.append((a == b and a != "null", "cpu_iki_mod_isci_eslemesi", f"{k1.get('mimari_modu')} {k1.get('kosu_kimligi')} ↔ {k2.get('mimari_modu')} {k2.get('kosu_kimligi')}: plan.isciler "
               + ("bayt bayt aynı: " + a if a == b else f"FARKLI: {a} ↔ {b}")))
     a, b = gercek_isci_eslemesi(k1), gercek_isci_eslemesi(k2)
-    s.append((a == b and a != "[]", "C7_iki_mod_gercek_isci", "çalışan işçilerin (sıra, kimlik, CPU) eşlemesi " + ("aynı: " + a if a == b else f"FARKLI: {a} ↔ {b}")))
+    s.append((a == b and a != "[]", "cpu_iki_mod_gercek_isci", "çalışan işçilerin (sıra, kimlik, CPU) eşlemesi " + ("aynı: " + a if a == b else f"FARKLI: {a} ↔ {b}")))
     d1, d2 = (k1.get("plan") or {}).get("diger"), (k2.get("plan") or {}).get("diger")
-    s.append((d1 == d2 and bool(d1), "C7_iki_mod_diger_kume", "diğer süreç kümesi " + (f"aynı: {Y.cpu_listesi_yaz(d1)}" if d1 == d2 and d1 else f"FARKLI: {d1} ↔ {d2}")))
+    s.append((d1 == d2 and bool(d1), "cpu_iki_mod_diger_kume", "diğer süreç kümesi " + (f"aynı: {Y.cpu_listesi_yaz(d1)}" if d1 == d2 and d1 else f"FARKLI: {d1} ↔ {d2}")))
     return s
 
 

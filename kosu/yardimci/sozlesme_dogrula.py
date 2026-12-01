@@ -1986,7 +1986,7 @@ def dogrula_nihai_rapor(c, d):
         if not (tam_sayi_mi(ts) and ts >= 1):
             h.ekle(f"{yol}.tespit_sayisi", "en az 1 olan tam sayı olmalı (adaydaki tespit sayısı)")
         elif x.get("konum") is None and ts != 1:
-            h.ekle(f"{yol}.tespit_sayisi", "konumsuz raporda 1 olmalı (her konumsuz tespit ayrı rapordur, birleştirilmez) (FR-18)")
+            h.ekle(f"{yol}.tespit_sayisi", "konumsuz raporda 1 olmalı (her konumsuz tespit ayrı rapordur, birleştirilmez)")
         ilk = tespit_kaynagi_denetle(h, c, f"{yol}.ilk_tespit", x.get("ilk_tespit"))
         yuk = tespit_kaynagi_denetle(h, c, f"{yol}.en_yuksek_guven_tespiti", x.get("en_yuksek_guven_tespiti"))
         if ilk is not None and yuk is not None:

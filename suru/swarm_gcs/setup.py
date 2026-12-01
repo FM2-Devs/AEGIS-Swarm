@@ -12,8 +12,8 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='Proje ekibi',
-    maintainer_email='takim@example.com',
+    maintainer='AEGIS-Swarm ekibi',
+    maintainer_email='noreply@example.com',
     description="Sürü yazılımının yer istasyonu paketi (görev koordinatörü, izleme, komut arayüzü iskeleti, kare sonucu ve merkezi mod alıcıları, sonuç defteri, sınırlayıcı sayacı, hedef birleştirme).",
     license='Apache-2.0',
     entry_points={

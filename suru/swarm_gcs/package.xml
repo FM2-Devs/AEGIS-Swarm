@@ -4,7 +4,7 @@
   <name>swarm_gcs</name>
   <version>0.1.0</version>
   <description>Sürü yazılımının yer istasyonu paketi. Görev koordinatörü (/gcs/mission_coordinator), izleme, komut arayüzü iskeleti, kare sonucu alıcısı, merkezi mod alıcısı, sonuç defteri, sınırlayıcı bayt sayacı ve nihai hedef birleştirme bu pakettedir.</description>
-  <maintainer email="takim@example.com">Proje ekibi</maintainer>
+  <maintainer email="noreply@example.com">AEGIS-Swarm ekibi</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>

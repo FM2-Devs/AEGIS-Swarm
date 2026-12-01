@@ -12,8 +12,8 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='Proje ekibi',
-    maintainer_email='takim@example.com',
+    maintainer='AEGIS-Swarm ekibi',
+    maintainer_email='noreply@example.com',
     description="Sürü yazılımının araç süreci paketi (İHA düğümü, px4_adapter, rota üretimi, durum makinesi, kamera alıcısı, çıkarım ve görüntü kanalı).",
     license='Apache-2.0',
     entry_points={

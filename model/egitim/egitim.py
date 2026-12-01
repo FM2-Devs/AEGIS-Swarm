@@ -690,7 +690,7 @@ def ozet_listesi_metni(klasor, a, c, zincir=True):
             raise ValueError(f"küme zinciri bozuk ({len(kh)} hata; ilki: {kh[0]})")
     bas = [
         "# Model ve veri dosyaları SHA-256 özet listesi (model ağırlıkları ve veri listeleri bu özet listesinde tutulur; depoda saklanmayan büyük "
-        "dosyalar özetleriyle izlenir; GŞÖA FR-31). Biçim: sha256sum (özet, iki boşluk, depo köküne göre yol).",
+        "dosyalar özetleriyle izlenir). Biçim: sha256sum (özet, iki boşluk, depo köküne göre yol).",
         f"# Üretim ve denetim: python3 model/egitim/egitim.py ozet-listesi {goreli(klasor)} [--check]. Dosyalar depoya girmez (.generated/); bu liste depodadır.",
         f"# Eğitim {d['ad']}: seçilen epoch {s['epoch']} ({s['agirlik']}; ölçüt {d['olcut']}, eşitlikte erken epoch; {SECIM_ADI}). "
         f"Çıkarım ağırlığı INF_GPU_MODEL = {a['inf_gpu_model']} (seçilen ağırlığın kopyası, kaynağıyla aynı özet).",

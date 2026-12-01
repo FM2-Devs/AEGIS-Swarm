@@ -908,7 +908,7 @@ def komut_ozet(kok, klasorler):
     }
     ilk = [s["ilk_kare_sn"] for s in sahne_bilgi]
     kare_sn = ozet["e_sure"]["kare_sn"]["ort"] + ozet["e_sure"]["isleme_sn"]["ort"]
-    ozet["e_sure"]["a4b_tahmini"] = {"goruntu": 8400, "sahne": 70, "kare_basina_sn": round(kare_sn, 3), "sahne_hazirlik_sn_ort": round(sum(ilk) / len(ilk), 2),
+    ozet["e_sure"]["tam_veri_tahmini"] = {"goruntu": 8400, "sahne": 70, "kare_basina_sn": round(kare_sn, 3), "sahne_hazirlik_sn_ort": round(sum(ilk) / len(ilk), 2),
                                      "toplam_sa": round((8400 * kare_sn + 70 * sum(ilk) / len(ilk)) / 3600, 2)}
     with open(os.path.join(kok, "ozet.json"), "w", encoding="utf-8") as f:
         json.dump(ozet, f, ensure_ascii=False, indent=1)
@@ -952,8 +952,8 @@ def ozet_md(o):
     s += ["## (e) Süre", "", f"Poz → üç kare: medyan {_d(e['kare_sn'])} sn, ort {_d(e['kare_sn'], 'ort')} sn, max {_d(e['kare_sn'], 'max')} sn; "
           f"kaydetme + overlay: medyan {_d(e['isleme_sn'])} sn. Sahne hazırlığı (kamera çağrısı → ilk kare): "
           + ", ".join(f"{x['sahne_kimligi']} {x['ilk_kare_sn']} sn" for x in o["sahneler"]) + ".",
-          f"Tam veri kümesi tahmini: {e['a4b_tahmini']['goruntu']} görüntü × {e['a4b_tahmini']['kare_basina_sn']} sn + {e['a4b_tahmini']['sahne']} sahne × "
-          f"{e['a4b_tahmini']['sahne_hazirlik_sn_ort']} sn ≈ {e['a4b_tahmini']['toplam_sa']} sa (dünya yükleme süresi hariç).", ""]
+          f"Tam veri kümesi tahmini: {e['tam_veri_tahmini']['goruntu']} görüntü × {e['tam_veri_tahmini']['kare_basina_sn']} sn + {e['tam_veri_tahmini']['sahne']} sahne × "
+          f"{e['tam_veri_tahmini']['sahne_hazirlik_sn_ort']} sn ≈ {e['tam_veri_tahmini']['toplam_sa']} sa (dünya yükleme süresi hariç).", ""]
     et = o["etiket"]
     s += ["## Kilitli etiket çıktısı (etiket/)", "", f"Yöntem {et['yontem']}, kenar kuralı (görünür oran eşiği), en küçük kenar ≥ {et['min_px']:g} px: {et['kutu']} kutu yazıldı, "
           f"{et['atilan']} kutu atıldı ({et['kayitli_kare']}/{o['kare']} kare bu alanı taşıyor; sınır kutusu iletisi gelmediği için etiketsiz kalan kare "
