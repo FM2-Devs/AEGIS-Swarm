@@ -46,9 +46,9 @@
    "fark": {
     "deger": 97.24,
     "birim": "%",
-    "gosterim": "%97,24 [97,24; 97,25]",
+    "gosterim": "%97,24 [97,24; 97,24]",
     "ga_alt": 97.24,
-    "ga_ust": 97.25
+    "ga_ust": 97.24
    },
    "karar_metni": "uçta mod lehine fark gösterildi",
    "birim": "Mbit/s",

@@ -13,7 +13,7 @@ Sahne düzeyinde %95 bootstrap (yeniden örnekleme) güven aralıklarıyla (GA):
 | Ölçüt | Uçta | Merkezi | Sahne başına iyileşme / fark, ortalama [%95 GA] | Karar |
 |---|---|---|---|---|
 | D, toplam ağ veri yükü | 16,51 MB | 1.088,28 MB | %98,48 [98,48; 98,48] | uçta mod lehine fark gösterildi |
-| B, ortalama ağ trafik hızı | 0,69 Mbit/s | 24,98 Mbit/s | %97,24 [97,24; 97,25] | uçta mod lehine fark gösterildi |
+| B, ortalama ağ trafik hızı | 0,69 Mbit/s | 24,98 Mbit/s | %97,24 [97,24; 97,24] | uçta mod lehine fark gösterildi |
 | T, toplam görev süresi | 191,80 s | 348,53 s | %44,97 [44,95; 44,99] | uçta mod lehine fark gösterildi |
 | L, uçtan uca tepki süresi, ortanca | 0,024 s | 79,10 s | 79,07 s [79,04; 79,10] | uçta mod lehine fark gösterildi |
 | L, 95. yüzdelik | 0,027 s | 149,59 s | 149,56 s [149,51; 149,62] | uçta mod lehine fark gösterildi |
