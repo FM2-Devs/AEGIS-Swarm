@@ -1,0 +1,49 @@
+name: Pages
+
+# Siteyi (web/ klasörü) GitHub Pages'e yayımlar. Yalnız web/ ya da bu dosya değişince çalışır.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Aynı anda tek yayım; çalışan yayım iptal edilmez, yenisi sıraya girer.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  yayimla:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.yayim.outputs.page_url }}
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: Yayım klasörünü hazırla
+        run: |
+          mkdir _site
+          cp -r web/. _site/
+          rm -f _site/veri_uret.py
+          touch _site/.nojekyll
+
+      - name: Pages'i yapılandır
+        uses: actions/configure-pages@v5
+
+      - name: Yayım paketini yükle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Yayımla
+        id: yayim
+        uses: actions/deploy-pages@v4
