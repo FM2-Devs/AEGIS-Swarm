@@ -17,7 +17,7 @@ Ortak ağ 25 Mbit/s ile sınırlıdır. 30 test sahnesi × 2 mod = 60 koşu yap�
 
 | Ölçüt | Uçta | Merkezi |
 |---|---|---|
-| Toplam ağ veri yükü | 16,51 MB | 1088,28 MB |
+| Toplam ağ veri yükü | 16,51 MB | 1.088,28 MB |
 | Ortalama ağ trafik hızı | 0,69 Mbit/s | 24,98 Mbit/s |
 | Toplam görev süresi | 191,80 s | 348,53 s |
 | Uçtan uca tepki süresi (ortanca) | 0,024 s | 79,10 s |
@@ -32,7 +32,7 @@ Precision (kesinlik) iki modda da düşüktür (≈ 0,38). Yanlış pozitiflerin
 | Makine | AMD Ryzen 9 7950X, 32 GB RAM, NVIDIA RTX 5070 (12 GB) |
 | Yazılım | Ubuntu 24.04, ROS 2 Jazzy, Gazebo Harmonic, PX4 SITL v1.16.0 |
 | Model | YOLO26L, iki sınıf (insan, enkaz) |
-| Eğitim verisi | Yalnız Gazebo görüntüleri: 70 sahnede 8400 kare (yarısı hedef merkezli, yarısı tarama ızgarası), 3859 insan ve 3087 enkaz kutusu |
+| Eğitim verisi | Yalnız Gazebo görüntüleri: 70 sahnede 8.400 kare (yarısı hedef merkezli, yarısı tarama ızgarası), 3.859 insan ve 3.087 enkaz kutusu |
 | Eğitim | 50 epoch, 42. epoch seçildi (doğrulama sahnelerinde iki sınıf ortalama AP50 0,994) |
 | Çıkarım | FP32, batch 1, giriş 640, güven eşiği 0,25 |
 
@@ -62,7 +62,7 @@ kosu/kosu.sh durdur
 | Klasör | İçerik |
 |---|---|
 | `suru/` | ROS 2 paketleri: İHA düğümü, yer istasyonu, iletiler |
-| `dunya/` | Sahne üretimi, varlıklar, 100 sahne (30'u test sahnesi) |
+| `dunya/` | Sahne üretimi, varlıklar, 100 sahne (30'u test sahnesi, kalanı `dunya/uretim/sahne_uret.py` betiğiyle oluşturulur) |
 | `model/` | Eğitim verisi üretimi ve model eğitimi |
 | `kosu/` | Koşu başlatma, otomasyon, ölçüm |
 | `analiz/` | Değerlendirme ve istatistik |

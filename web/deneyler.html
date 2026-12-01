@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deneyler | AEGIS</title>
-<meta name="description" content="AEGIS deney tasarımı: iki mimari, ölçütler, kilitli ayarlar, istatistik yöntemi ve simülasyon sınırları.">
+<meta name="description" content="AEGIS deney tasarımı: iki mimari, ölçütler, sabit ayarlar, istatistik yöntemi ve simülasyon sınırları.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="css/stil.css?v=20261201c">
@@ -54,8 +54,8 @@
 </div></section>
 
 <section class="bolum gri" id="ayarlar"><div class="kap">
-<h2 class="belir">Kilitli ayarlar</h2>
-<p class="soluk dar belir">Bu değerler veri toplanmadan önce kilitlendi ve sonuçlara bakılarak değiştirilmedi. Hepsi <code>yapilandirma/deney.env</code> dosyasından okunur. İki mod aynı model ağırlığını ve aynı çıkarım ayarlarını kullanır.</p>
+<h2 class="belir">Sabit ayarlar</h2>
+<p class="soluk dar belir">Bu değerler veri toplanmadan önce sabitlendi ve sonuçlara bakılarak değiştirilmedi. Hepsi <code>yapilandirma/deney.env</code> dosyasından okunur. İki mod aynı model ağırlığını ve aynı çıkarım ayarlarını kullanır.</p>
 <div class="tablo-sar belir"><table><thead><tr><th scope="col">Ayar</th><th scope="col">Değer</th><th scope="col">Anahtar</th></tr></thead><tbody>
 <tr><td>Güven eşiği</td><td>0,25</td><td><code>INF_CONF</code></td></tr>
 <tr><td>NMS</td><td>kapalı (<code>nms=False</code>)</td><td><code>INF_NMS</code></td></tr>
@@ -66,7 +66,7 @@
 <tr><td>Ortak ağ kapasitesi</td><td>25 Mbit/s</td><td><code>LINK_RATE_MBIT</code></td></tr>
 <tr><td>Sınırlayıcı kuyruğu</td><td>4 MiB, FIFO</td><td><code>LINK_QUEUE_BYTES</code></td></tr>
 <tr><td>Kare hızı</td><td>2 kare/s</td><td><code>CAM_RATE_HZ</code></td></tr>
-<tr><td>Zaman aşımı H</td><td>1140 s</td><td><code>ZAMAN_ASIMI_H_SN</code></td></tr>
+<tr><td>Zaman aşımı H</td><td>1.140 s</td><td><code>ZAMAN_ASIMI_H_SN</code></td></tr>
 </tbody></table></div>
 <h3 class="belir">Zaman aşımı H</h3>
 <div class="dar belir"><p>H, iki mod için ortak olan toplam görev süresi sınırıdır. H, 60 koşudan önce, nihai yapılandırmayla yapılan pilot koşulara dayanarak hesaplandı. Formül, pilotlarda gözlenen en büyük değerleri kullanır ve sonucu dakikaya yukarı yuvarlar. T, H'yi aşacaksa COMPLETE yayımlanmaz ve koşu "tamamlanamadı" kaydedilir. Tamamlanamayan koşu dışlanmaz, süresi en az H olarak sağdan sansürlü gösterilir. Bu deneyde bütün koşular tamamlandı.</p></div>

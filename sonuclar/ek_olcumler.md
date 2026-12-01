@@ -12,7 +12,7 @@ Koşu ve sahne düzeyindeki tablolar [`tablolar/ek_olcumler/`](tablolar/ek_olcum
 
 ## 2. Kare sayısı
 
-Görev karelerinin hepsi sonuç üretti. İki modda da sonuç oranı 1,00, kare alınamadı oranı 0,00. İşlem hatası ve geç gelen kare yok. Beklenen kare sayısı koşu başına 1146–1151 (ortalama uçta 1148,2, merkezi 1148,4).
+Görev karelerinin hepsi sonuç üretti. İki modda da sonuç oranı 1,00, kare alınamadı oranı 0,00. İşlem hatası ve geç gelen kare yok. Beklenen kare sayısı koşu başına 1.146–1.151 (ortalama uçta 1.148,2, merkezi 1.148,4).
 
 Aynı sahnenin iki modu arasında beklenen kare sayısı 11 sahnede aynı, 19 sahnede en çok 3 kare farklı. Farkın yönü sabit değil: 8 sahnede uçta, 11 sahnede merkezi mod fazla. En büyük fark, koşunun kare sayısının yaklaşık %0,26'sıdır. İki modda tarama aynı rotada ve aynı hızda yapılır. Farkın nedeni incelenmedi. Sahne sahne döküm: [`kare_farki.md`](tablolar/ek_olcumler/kare_farki.md).
 
@@ -48,13 +48,13 @@ Yanlış pozitiflerin (FP) çoğu, gerçek bir hedefin fazladan raporudur. Büy�
 
 | FP sınıfı | Uçta | Merkezi |
 |---|---|---|
-| Aynı sınıftan bir hedefin 5 m içinde (fazladan rapor) | 1191 (%82) | 1220 (%81) |
+| Aynı sınıftan bir hedefin 5 m içinde (fazladan rapor) | 1.191 (%82) | 1.220 (%81) |
 | Yalnız öteki sınıftan bir hedefin 5 m içinde | 0 | 0 |
 | Her hedefe 5 m'den uzak; aynı sınıftan en yakın hedef 5–10 m | 65 | 95 |
 | Her hedefe 5 m'den uzak; 10–15 m | 6 | 6 |
 | Her hedefe 5 m'den uzak; 15 m'den fazla | 195 | 186 |
 | Konumsuz rapor | 0 | 0 |
-| Toplam | 1457 | 1507 |
+| Toplam | 1.457 | 1.507 |
 
 - **Hedef başına rapor:** 450 enkaz hedefinin hiçbirinde tek rapor yok, çoğunda 3–4 rapor var. 450 insan hedefinin uçta 428'inde, merkezi modda 423'ünde tek rapor var. Tablo: [`aday.md`](tablolar/ek_olcumler/aday.md).
 - **İki hedefin tek rapora birleşmesi:** test sahnelerinde en yakın iki hedef arası 10,14–19,99 m, yani birleştirme aralığının en az 4 katı. Böyle bir birleşmenin izi görülmedi. Tablo: [`hedef_arasi.md`](tablolar/ek_olcumler/hedef_arasi.md).
@@ -68,16 +68,16 @@ Tablo: [`fp_sinif.md`](tablolar/ek_olcumler/fp_sinif.md). Precision değerleri: 
 
 ## 7. COMPLETE iletisinin bayt sayısı
 
-İHA'ların görev sonunda gönderdiği COMPLETE iletisinin bayt sayısı ayrı bir ek ölçüdür. Veri yükü, trafik hızı, görev süresi ve tepki süresi hesabına girmez. Olağan değer merkezi modda 12522, uçta 13968 bayttır. Altı koşuda farklı çıktı:
+İHA'ların görev sonunda gönderdiği COMPLETE iletisinin bayt sayısı ayrı bir ek ölçüdür. Veri yükü, trafik hızı, görev süresi ve tepki süresi hesabına girmez. Olağan değer merkezi modda 12.522, uçta 13.968 bayttır. Altı koşuda farklı çıktı:
 
 | Sahne | Mod | Bayt | COMPLETE sonrası paket | Bekleyen talep |
 |---|---|---|---|---|
-| S-TEST-0014 | merkezi | 12390 | 67 | 0 |
-| S-TEST-0018 | merkezi | 10958 | 55 | 8 |
-| S-TEST-0020 | merkezi | 12390 | 67 | 0 |
-| S-TEST-0023 | uçta | 55408 | 152 | 0 |
-| S-TEST-0026 | uçta | 55408 | 152 | 0 |
-| S-TEST-0029 | merkezi | 12390 | 67 | 0 |
+| S-TEST-0014 | merkezi | 12.390 | 67 | 0 |
+| S-TEST-0018 | merkezi | 10.958 | 55 | 8 |
+| S-TEST-0020 | merkezi | 12.390 | 67 | 0 |
+| S-TEST-0023 | uçta | 55.408 | 152 | 0 |
+| S-TEST-0026 | uçta | 55.408 | 152 | 0 |
+| S-TEST-0029 | merkezi | 12.390 | 67 | 0 |
 
 Sapan değerler birkaç sabit değerde toplanır. S-TEST-0018'de okuma anında ağ sınırlayıcısında 8 paket bekliyordu. Ötekilerin nedeni bilinmiyor. Bu koşularda öteki ölçüler olağan aralıkta ve sayaçlar tutarlı. Koşular dışlanmadı, değerler düzeltilmedi.
 

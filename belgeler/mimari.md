@@ -110,7 +110,7 @@ Ortak COMPLETE için üç koşul gerekir:
 3. Nihai hedef birleştirme tamamlanmıştır.
 
 COMPLETE iletisinin gönderimi t1'den sonra olur ve veri yüküne girmez.
-Koşullar zaman aşımı H (1140 s) içinde sağlanmazsa koşu "tamamlanamadı" olarak kaydedilir.
+Koşullar zaman aşımı H (1.140 s) içinde sağlanmazsa koşu "tamamlanamadı" olarak kaydedilir.
 
 ## 5. Ölçüm anları
 

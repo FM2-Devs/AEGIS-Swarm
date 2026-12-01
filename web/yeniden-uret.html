@@ -37,7 +37,9 @@
 <h2 class="belir">Adımlar</h2>
 <ol class="adim dar">
 <li class="belir"><h3>Depoyu alın</h3>
-<p>Depoyu klonlayın ve klasörüne girin.</p></li>
+<p>Depoyu klonlayın ve klasörüne girin.</p>
+<pre><code>git clone https://github.com/FM2-Devs/AEGIS-Swarm.git
+cd AEGIS-Swarm</code></pre></li>
 <li class="belir"><h3>Kurulumu önceden izleyin</h3>
 <p>Hiçbir şey kurmadan yapılacak işleri gösterir. Sudo gerektirmez.</p>
 <pre><code>kurulum/kur.sh --dry-run</code></pre></li>
@@ -73,7 +75,7 @@ kosu/kosu_otomasyon.sh durum</code></pre></li>
 <h2 class="belir">Depo yapısı</h2>
 <div class="tablo-sar belir"><table><thead><tr><th scope="col">Klasör</th><th scope="col">İçerik</th></tr></thead><tbody>
 <tr><td><code>suru/</code></td><td>ROS 2 paketleri: İHA düğümü, yer istasyonu, iletiler</td></tr>
-<tr><td><code>dunya/</code></td><td>Sahne üretimi, varlıklar, 100 sahne (30'u test sahnesi)</td></tr>
+<tr><td><code>dunya/</code></td><td>Sahne üretimi, varlıklar, 100 sahne (30'u test sahnesi, kalanı <code>dunya/uretim/sahne_uret.py</code> betiğiyle oluşturulur)</td></tr>
 <tr><td><code>model/</code></td><td>Eğitim verisi üretimi ve model eğitimi</td></tr>
 <tr><td><code>kosu/</code></td><td>Koşu başlatma, otomasyon, ölçüm</td></tr>
 <tr><td><code>analiz/</code></td><td>Değerlendirme ve istatistik</td></tr>

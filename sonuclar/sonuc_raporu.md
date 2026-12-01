@@ -12,7 +12,7 @@ Sahne düzeyinde %95 bootstrap (yeniden örnekleme) güven aralıklarıyla (GA):
 
 | Ölçüt | Uçta | Merkezi | Sahne başına iyileşme / fark, ortalama [%95 GA] | Karar |
 |---|---|---|---|---|
-| D, toplam ağ veri yükü | 16,51 MB | 1088,28 MB | %98,48 [98,48; 98,48] | uçta mod lehine fark gösterildi |
+| D, toplam ağ veri yükü | 16,51 MB | 1.088,28 MB | %98,48 [98,48; 98,48] | uçta mod lehine fark gösterildi |
 | B, ortalama ağ trafik hızı | 0,69 Mbit/s | 24,98 Mbit/s | %97,24 [97,24; 97,25] | uçta mod lehine fark gösterildi |
 | T, toplam görev süresi | 191,80 s | 348,53 s | %44,97 [44,95; 44,99] | uçta mod lehine fark gösterildi |
 | L, uçtan uca tepki süresi, ortanca | 0,024 s | 79,10 s | 79,07 s [79,04; 79,10] | uçta mod lehine fark gösterildi |
@@ -47,7 +47,7 @@ Rota sapması, konum hatası, kare akışı ve sahne düzeyindeki ayrıntılar: 
 
 | Öğe | Değer |
 |---|---|
-| Simülasyon | PX4 SITL v1.16.0, Gazebo Harmonic, ROS 2 Jazzy; hepsi aynı bilgisayarda |
+| Simülasyon | PX4 SITL v1.16.0, Gazebo Harmonic, ROS 2 Jazzy. Hepsi aynı bilgisayarda |
 | Donanım | AMD Ryzen 9 7950X, 32 GB RAM, NVIDIA RTX 5070 (tek GPU, iki mod paylaşır) |
 | Sürü | 3 İHA, 30 m irtifa, 5 m/s; 300 m × 300 m alan üç şeride bölünür |
 | Kamera | 2 kare/s, yatay görüş açısı 65° |

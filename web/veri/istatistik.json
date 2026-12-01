@@ -450,7 +450,7 @@
     "planlanan_cift": 30,
     "tanimsiz_cift": 0,
     "kosullu": false,
-    "not": "operasyonel yeterlilik anlamına gelmez; mutlak R ayrıca raporlanır"
+    "not": "operasyonel yeterlilik anlamına gelmez. Mutlak R ayrıca raporlanır"
    }
   ],
   "sansurlu_ozet": [

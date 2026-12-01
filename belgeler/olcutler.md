@@ -96,14 +96,14 @@ R eşiği e, sahne başına 2 hedeflik farktır: e = −100 × `KARAR_R_ESIK_HED
 
 ## Zaman aşımı H
 
-H, iki mod için ortak olan toplam görev süresi sınırıdır: `ZAMAN_ASIMI_H_SN` = 1140 s. H, 60 koşudan önce, nihai yapılandırmayla yapılan pilot koşulara dayanarak hesaplandı:
+H, iki mod için ortak olan toplam görev süresi sınırıdır: `ZAMAN_ASIMI_H_SN` = 1.140 s. H, 60 koşudan önce, nihai yapılandırmayla yapılan pilot koşulara dayanarak hesaplandı:
 
 H = 60 × ⌈2 × max(Tp, Sp + 8 × Dp / C) / 60⌉
 
 - Tp: pilotlarda gözlenen en büyük T (349,162 s).
 - Sp: t0'dan son İHA'nın tarama bitişine kadar gözlenen en büyük süre (192,275 s).
-- Dp: pilotlarda ölçülen en büyük D (1090,850 MB). C: ağ kapasitesi (25 Mbit/s).
+- Dp: pilotlarda ölçülen en büyük D (1.090,850 MB). C: ağ kapasitesi (25 Mbit/s).
 
-Baskın kol Sp + 8 × Dp / C = 541,347 s, iki katı 1082,695 s, dakikaya yukarı yuvarlanınca H = 1140 s olur. H, yer istasyonunda t0'ın monotonik anından sayılır. T, H'yi aşacaksa COMPLETE yayımlanmaz ve koşu "tamamlanamadı" kaydedilir (T = H aşım değildir). Tamamlanamayan koşu dışlanmaz. Süresi en az H olarak sağdan sansürlü gösterilir, o ana kadarki baytlar kısmi trafik olarak tutulur ([`analiz/degerlendirme/sansurlu_kosu.py`](../analiz/degerlendirme/sansurlu_kosu.py)). Bu koşunun çifti ortalamaya katılmaz. Bir koşu bile tamamlanamazsa kararlar yalnız tamamlanan çiftlerle sınırlı koşullu sonuç olarak verilir.
+Baskın kol Sp + 8 × Dp / C = 541,347 s, iki katı 1.082,695 s, dakikaya yukarı yuvarlanınca H = 1.140 s olur. H, yer istasyonunda t0'ın monotonik anından sayılır. T, H'yi aşacaksa COMPLETE yayımlanmaz ve koşu "tamamlanamadı" kaydedilir (T = H aşım değildir). Tamamlanamayan koşu dışlanmaz. Süresi en az H olarak sağdan sansürlü gösterilir, o ana kadarki baytlar kısmi trafik olarak tutulur ([`analiz/degerlendirme/sansurlu_kosu.py`](../analiz/degerlendirme/sansurlu_kosu.py)). Bu koşunun çifti ortalamaya katılmaz. Bir koşu bile tamamlanamazsa kararlar yalnız tamamlanan çiftlerle sınırlı koşullu sonuç olarak verilir.
 
 > Bu bir simülasyon deneyidir. Ölçütler simülasyon ve emüle edilen ağ koşullarında tanımlıdır, operasyonel yeterlilik anlamına gelmez.

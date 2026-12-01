@@ -67,7 +67,7 @@ KARAR_METNI = {   # karar cümleleri
     "tanimsiz": "karar verilemedi (güven aralığı tanımsız)",
 }
 NOT_ESDEGER_DEGIL = "eşdeğerlik anlamına gelmez"
-NOT_YETERLILIK_DEGIL = "operasyonel yeterlilik anlamına gelmez; mutlak R ayrıca raporlanır"
+NOT_YETERLILIK_DEGIL = "operasyonel yeterlilik anlamına gelmez. Mutlak R ayrıca raporlanır"
 SUTUNLAR = ["olcut", "kaynak_tablo", "tur", "birim", "ortalama", "ga_alt", "ga_ust", "esik", "karar", "karar_metni", "kalan_cift", "planlanan_cift",
             "tanimsiz_cift", "kosullu", "not"]
 ESIK_ANAHTARI = "KARAR_R_ESIK_HEDEF"
@@ -154,7 +154,7 @@ def analiz(ga, kilit):
     Yapılandırmadakinden farklı tohum ya da yeniden örnekleme sayısıyla üretilmiş satır GirdiHatasi verir."""
     for (t, o), k in ga.items():
         if (k["yeniden_ornekleme"], k["tohum"]) != (kilit["yeniden_ornekleme"], kilit["tohum"]):
-            raise GirdiHatasi(f"bootstrap_ga: {t}/{o}: yeniden örnekleme {k['yeniden_ornekleme']}, tohum {k['tohum']}; kilitli değerler "
+            raise GirdiHatasi(f"bootstrap_ga: {t}/{o}: yeniden örnekleme {k['yeniden_ornekleme']}, tohum {k['tohum']}; sabit değerler "
                               f"{kilit['yeniden_ornekleme']}, {kilit['tohum']}")
     satirlar = []
     for kaynak, olcut, tur, birim in OLCUTLER:

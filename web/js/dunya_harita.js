@@ -188,7 +188,7 @@
 
     var acikCizim = 'Yukarıdan görünüm, vektör çizim. ' + (arka.yollar || []).length + ' yol, ' + (arka.binalar || []).length +
       ' bina, ' + sayilar.insan + ' insan ve ' + sayilar.enkaz + ' enkaz hedefi, üç şerit.';
-    var acikGazebo = 'Gazebo simülasyonundan alınan tepeden görüntü; üstünde ' + sayilar.insan + ' insan ve ' + sayilar.enkaz +
+    var acikGazebo = 'Gazebo simülasyonundan alınan tepeden görüntü. Üstünde ' + sayilar.insan + ' insan ve ' + sayilar.enkaz +
       ' enkaz hedefi, üç şerit ve rotalar işaretlenmiştir. Gerçek fotoğraf değildir.';
 
     // Zemin seçimi (radyo düğmeleri)
